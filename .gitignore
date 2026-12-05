@@ -13,6 +13,11 @@ credentials*.json
 .npmrc
 .pypirc
 node_modules/
+dist/
+*.local
 __pycache__/
 .venv/
 venv/
+
+# 浏览器冒烟测试临时文件
+.smoke/

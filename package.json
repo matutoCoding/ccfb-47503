@@ -1,0 +1,19 @@
+{
+  "name": "snowmaking-sim",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "北方雪场造雪覆盖仿真 — TypeScript + WebGPU",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "node --experimental-strip-types --test \"src/**/*.test.ts\""
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "@webgpu/types": "~0.1.74",
+    "typescript": "~5.9.3",
+    "vite": "~8.4.1"
+  }
+}
