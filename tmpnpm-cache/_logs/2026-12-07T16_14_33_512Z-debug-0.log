@@ -1,0 +1,774 @@
+0 verbose cli D:\install\work\nodejs\node.exe D:\install\work\nodejs\node_modules\npm\bin\npm-cli.js
+1 info using npm@10.9.4
+2 info using node@v22.21.0
+3 silly config load:file:D:\install\work\nodejs\node_modules\npm\npmrc
+4 silly config load:file:D:\work\biaozhu\userFeedBack\task-data\47503\workspace\snow-sim\.npmrc
+5 silly config load:file:C:\Users\Administrator\.npmrc
+6 silly config load:file:C:\Users\Administrator\AppData\Roaming\npm\etc\npmrc
+7 verbose title npm install vite typescript @webgpu/types
+8 verbose argv "install" "--cache" "../tmpnpm-cache" "vite" "typescript" "@webgpu/types" "--no-audit" "--no-fund"
+9 verbose logfile logs-max:10 dir:D:\work\biaozhu\userFeedBack\task-data\47503\workspace\tmpnpm-cache\_logs\2026-12-07T16_14_33_512Z-
+10 verbose logfile D:\work\biaozhu\userFeedBack\task-data\47503\workspace\tmpnpm-cache\_logs\2026-12-07T16_14_33_512Z-debug-0.log
+11 silly logfile done cleaning log files
+12 silly packumentCache heap:4345298944 maxSize:1086324736 maxEntrySize:543162368
+13 silly idealTree buildDeps
+14 silly fetch manifest vite@*
+15 silly packumentCache full:https://registry.npmmirror.com/vite cache-miss
+16 http fetch GET 200 https://registry.npmmirror.com/vite 3803ms (cache miss)
+17 silly packumentCache full:https://registry.npmmirror.com/vite set size:6268280 disposed:false
+18 silly fetch manifest @types/node@^20.19.0 || >=22.12.0
+19 silly packumentCache full:https://registry.npmmirror.com/@types%2fnode cache-miss
+20 http cache https://registry.npmmirror.com/@types%2fnode 216ms (cache hit)
+21 silly packumentCache full:https://registry.npmmirror.com/@types%2fnode set size:10476297 disposed:false
+22 silly fetch manifest @vitejs/devtools@^0.7.1 || ^0.8.0
+23 silly packumentCache full:https://registry.npmmirror.com/@vitejs%2fdevtools cache-miss
+24 http fetch GET 200 https://registry.npmmirror.com/@vitejs%2fdevtools 3063ms (cache miss)
+25 silly packumentCache full:https://registry.npmmirror.com/@vitejs%2fdevtools set size:48508 disposed:false
+26 silly fetch manifest @vitejs/devtools-oxc@^0.8.3
+27 silly packumentCache full:https://registry.npmmirror.com/@vitejs%2fdevtools-oxc cache-miss
+28 http fetch GET 200 https://registry.npmmirror.com/@vitejs%2fdevtools-oxc 1492ms (cache miss)
+29 silly packumentCache full:https://registry.npmmirror.com/@vitejs%2fdevtools-oxc set size:15818 disposed:false
+30 silly fetch manifest @vitejs/devtools-rolldown@^0.8.3
+31 silly packumentCache full:https://registry.npmmirror.com/@vitejs%2fdevtools-rolldown cache-miss
+32 http fetch GET 200 https://registry.npmmirror.com/@vitejs%2fdevtools-rolldown 1040ms (cache miss)
+33 silly packumentCache full:https://registry.npmmirror.com/@vitejs%2fdevtools-rolldown set size:35587 disposed:false
+34 silly fetch manifest @vitejs/devtools-vite@^0.8.3
+35 silly packumentCache full:https://registry.npmmirror.com/@vitejs%2fdevtools-vite cache-miss
+36 http fetch GET 200 https://registry.npmmirror.com/@vitejs%2fdevtools-vite 926ms (cache miss)
+37 silly packumentCache full:https://registry.npmmirror.com/@vitejs%2fdevtools-vite set size:27129 disposed:false
+38 silly fetch manifest @vitejs/devtools-vitest@^0.8.3
+39 silly packumentCache full:https://registry.npmmirror.com/@vitejs%2fdevtools-vitest cache-miss
+40 http fetch GET 200 https://registry.npmmirror.com/@vitejs%2fdevtools-vitest 511ms (cache miss)
+41 silly packumentCache full:https://registry.npmmirror.com/@vitejs%2fdevtools-vitest set size:12875 disposed:false
+42 silly fetch manifest vitest@*
+43 silly packumentCache full:https://registry.npmmirror.com/vitest cache-miss
+44 http fetch GET 200 https://registry.npmmirror.com/vitest 1110ms (cache miss)
+45 silly packumentCache full:https://registry.npmmirror.com/vitest set size:418546 disposed:false
+46 silly fetch manifest @edge-runtime/vm@*
+47 silly packumentCache full:https://registry.npmmirror.com/@edge-runtime%2fvm cache-miss
+48 http fetch GET 200 https://registry.npmmirror.com/@edge-runtime%2fvm 525ms (cache miss)
+49 silly packumentCache full:https://registry.npmmirror.com/@edge-runtime%2fvm set size:79041 disposed:false
+50 silly fetch manifest @opentelemetry/api@^1.9.0
+51 silly packumentCache full:https://registry.npmmirror.com/@opentelemetry%2fapi cache-miss
+52 http cache https://registry.npmmirror.com/@opentelemetry%2fapi 186ms (cache hit)
+53 silly packumentCache full:https://registry.npmmirror.com/@opentelemetry%2fapi set size:233780 disposed:false
+54 silly fetch manifest @vitest/browser-playwright@5.1.2
+55 silly packumentCache full:https://registry.npmmirror.com/@vitest%2fbrowser-playwright cache-miss
+56 http fetch GET 200 https://registry.npmmirror.com/@vitest%2fbrowser-playwright 835ms (cache miss)
+57 silly packumentCache full:https://registry.npmmirror.com/@vitest%2fbrowser-playwright set size:28509 disposed:false
+58 silly fetch manifest playwright@*
+59 silly packumentCache full:https://registry.npmmirror.com/playwright cache-miss
+60 http cache https://registry.npmmirror.com/playwright 494ms (cache hit)
+61 silly packumentCache full:https://registry.npmmirror.com/playwright set size:14255731 disposed:false
+62 silly fetch manifest @vitest/browser-preview@5.1.2
+63 silly packumentCache full:https://registry.npmmirror.com/@vitest%2fbrowser-preview cache-miss
+64 http fetch GET 200 https://registry.npmmirror.com/@vitest%2fbrowser-preview 175ms (cache miss)
+65 silly packumentCache full:https://registry.npmmirror.com/@vitest%2fbrowser-preview set size:27063 disposed:false
+66 silly fetch manifest @vitest/browser-webdriverio@^5.0.0-beta.5 || >=5.0.0
+67 silly packumentCache full:https://registry.npmmirror.com/@vitest%2fbrowser-webdriverio cache-miss
+68 http fetch GET 200 https://registry.npmmirror.com/@vitest%2fbrowser-webdriverio 945ms (cache miss)
+69 silly packumentCache full:https://registry.npmmirror.com/@vitest%2fbrowser-webdriverio set size:23267 disposed:false
+70 silly fetch manifest webdriverio@*
+71 silly packumentCache full:https://registry.npmmirror.com/webdriverio cache-miss
+72 http fetch GET 200 https://registry.npmmirror.com/webdriverio 930ms (cache miss)
+73 silly packumentCache full:https://registry.npmmirror.com/webdriverio set size:459013 disposed:false
+74 silly fetch manifest puppeteer-core@>=24 <26
+75 silly packumentCache full:https://registry.npmmirror.com/puppeteer-core cache-miss
+76 http fetch GET 200 https://registry.npmmirror.com/puppeteer-core 653ms (cache miss)
+77 silly packumentCache full:https://registry.npmmirror.com/puppeteer-core set size:235677 disposed:false
+78 silly fetch manifest @vitest/coverage-istanbul@5.1.2
+79 silly packumentCache full:https://registry.npmmirror.com/@vitest%2fcoverage-istanbul cache-miss
+80 http fetch GET 200 https://registry.npmmirror.com/@vitest%2fcoverage-istanbul 593ms (cache miss)
+81 silly packumentCache full:https://registry.npmmirror.com/@vitest%2fcoverage-istanbul set size:126040 disposed:false
+82 silly fetch manifest @vitest/coverage-v8@5.1.2
+83 silly packumentCache full:https://registry.npmmirror.com/@vitest%2fcoverage-v8 cache-miss
+84 http fetch GET 200 https://registry.npmmirror.com/@vitest%2fcoverage-v8 348ms (cache miss)
+85 silly packumentCache full:https://registry.npmmirror.com/@vitest%2fcoverage-v8 set size:82479 disposed:false
+86 silly fetch manifest @vitest/browser@5.1.2
+87 silly packumentCache full:https://registry.npmmirror.com/@vitest%2fbrowser cache-miss
+88 http fetch GET 200 https://registry.npmmirror.com/@vitest%2fbrowser 480ms (cache miss)
+89 silly packumentCache full:https://registry.npmmirror.com/@vitest%2fbrowser set size:147462 disposed:false
+90 silly fetch manifest @vitest/ui@5.1.2
+91 silly packumentCache full:https://registry.npmmirror.com/@vitest%2fui cache-miss
+92 http fetch GET 200 https://registry.npmmirror.com/@vitest%2fui 828ms (cache miss)
+93 silly packumentCache full:https://registry.npmmirror.com/@vitest%2fui set size:268525 disposed:false
+94 silly fetch manifest happy-dom@*
+95 silly packumentCache full:https://registry.npmmirror.com/happy-dom cache-miss
+96 http fetch GET 200 https://registry.npmmirror.com/happy-dom 537ms (cache miss)
+97 silly packumentCache full:https://registry.npmmirror.com/happy-dom set size:394607 disposed:false
+98 silly fetch manifest jsdom@*
+99 silly packumentCache full:https://registry.npmmirror.com/jsdom cache-miss
+100 http fetch GET 200 https://registry.npmmirror.com/jsdom 427ms (cache miss)
+101 silly packumentCache full:https://registry.npmmirror.com/jsdom set size:133150 disposed:false
+102 silly fetch manifest canvas@^3.0.0
+103 silly packumentCache full:https://registry.npmmirror.com/canvas cache-miss
+104 http fetch GET 200 https://registry.npmmirror.com/canvas 377ms (cache miss)
+105 silly packumentCache full:https://registry.npmmirror.com/canvas set size:65554 disposed:false
+106 silly fetch manifest esbuild@^0.27.0 || ^0.28.0
+107 silly packumentCache full:https://registry.npmmirror.com/esbuild cache-miss
+108 http cache https://registry.npmmirror.com/esbuild 487ms (cache hit)
+109 silly packumentCache full:https://registry.npmmirror.com/esbuild set size:1015340 disposed:false
+110 silly fetch manifest jiti@>=1.21.0
+111 silly packumentCache full:https://registry.npmmirror.com/jiti cache-miss
+112 http fetch GET 200 https://registry.npmmirror.com/jiti 1073ms (cache miss)
+113 silly packumentCache full:https://registry.npmmirror.com/jiti set size:61717 disposed:false
+114 silly fetch manifest less@^4.0.0
+115 silly packumentCache full:https://registry.npmmirror.com/less cache-miss
+116 http fetch GET 200 https://registry.npmmirror.com/less 687ms (cache miss)
+117 silly packumentCache full:https://registry.npmmirror.com/less set size:69430 disposed:false
+118 silly fetch manifest sass@^1.70.0
+119 silly packumentCache full:https://registry.npmmirror.com/sass cache-miss
+120 http fetch GET 200 https://registry.npmmirror.com/sass 822ms (cache miss)
+121 silly packumentCache full:https://registry.npmmirror.com/sass set size:135002 disposed:false
+122 silly fetch manifest sass-embedded@^1.70.0
+123 silly packumentCache full:https://registry.npmmirror.com/sass-embedded cache-miss
+124 http fetch GET 200 https://registry.npmmirror.com/sass-embedded 555ms (cache miss)
+125 silly packumentCache full:https://registry.npmmirror.com/sass-embedded set size:84375 disposed:false
+126 silly fetch manifest stylus@>=0.54.8
+127 silly packumentCache full:https://registry.npmmirror.com/stylus cache-miss
+128 http fetch GET 200 https://registry.npmmirror.com/stylus 1174ms (cache miss)
+129 silly packumentCache full:https://registry.npmmirror.com/stylus set size:65242 disposed:false
+130 silly fetch manifest sugarss@^5.0.0
+131 silly packumentCache full:https://registry.npmmirror.com/sugarss cache-miss
+132 http fetch GET 200 https://registry.npmmirror.com/sugarss 806ms (cache miss)
+133 silly packumentCache full:https://registry.npmmirror.com/sugarss set size:9060 disposed:false
+134 silly fetch manifest postcss@^8.3.3
+135 silly packumentCache full:https://registry.npmmirror.com/postcss cache-miss
+136 http fetch GET 200 https://registry.npmmirror.com/postcss 577ms (cache miss)
+137 silly packumentCache full:https://registry.npmmirror.com/postcss set size:106400 disposed:false
+138 silly fetch manifest terser@^5.16.0
+139 silly packumentCache full:https://registry.npmmirror.com/terser cache-miss
+140 http fetch GET 200 https://registry.npmmirror.com/terser 1114ms (cache miss)
+141 silly packumentCache full:https://registry.npmmirror.com/terser set size:117455 disposed:false
+142 silly fetch manifest tsx@^4.8.1
+143 silly packumentCache full:https://registry.npmmirror.com/tsx cache-miss
+144 http cache https://registry.npmmirror.com/tsx 198ms (cache hit)
+145 silly packumentCache full:https://registry.npmmirror.com/tsx set size:366284 disposed:false
+146 silly fetch manifest yaml@^2.4.2
+147 silly packumentCache full:https://registry.npmmirror.com/yaml cache-miss
+148 http fetch GET 200 https://registry.npmmirror.com/yaml 816ms (cache miss)
+149 silly packumentCache full:https://registry.npmmirror.com/yaml set size:59181 disposed:false
+150 silly fetch manifest typescript@*
+151 silly packumentCache full:https://registry.npmmirror.com/typescript cache-miss
+152 http fetch GET 200 https://registry.npmmirror.com/typescript 880ms (cache miss)
+153 silly packumentCache full:https://registry.npmmirror.com/typescript set size:1764138 disposed:false
+154 silly fetch manifest @webgpu/types@*
+155 silly packumentCache full:https://registry.npmmirror.com/@webgpu%2ftypes cache-miss
+156 http fetch GET 200 https://registry.npmmirror.com/@webgpu%2ftypes 674ms (cache miss)
+157 silly packumentCache full:https://registry.npmmirror.com/@webgpu%2ftypes set size:53672 disposed:false
+158 silly placeDep ROOT @webgpu/types@0.1.74 OK for: snow-sim@1.0.0 want: *
+159 silly placeDep ROOT typescript@7.0.2 OK for: snow-sim@1.0.0 want: *
+160 silly placeDep ROOT vite@8.4.1 OK for: snow-sim@1.0.0 want: *
+161 silly fetch manifest @typescript/typescript-win32-x64@7.0.2
+162 silly packumentCache full:https://registry.npmmirror.com/@typescript%2ftypescript-win32-x64 cache-miss
+163 silly fetch manifest @typescript/typescript-win32-arm64@7.0.2
+164 silly packumentCache full:https://registry.npmmirror.com/@typescript%2ftypescript-win32-arm64 cache-miss
+165 silly fetch manifest @typescript/typescript-linux-x64@7.0.2
+166 silly packumentCache full:https://registry.npmmirror.com/@typescript%2ftypescript-linux-x64 cache-miss
+167 silly fetch manifest @typescript/typescript-linux-arm@7.0.2
+168 silly packumentCache full:https://registry.npmmirror.com/@typescript%2ftypescript-linux-arm cache-miss
+169 silly fetch manifest @typescript/typescript-linux-arm64@7.0.2
+170 silly packumentCache full:https://registry.npmmirror.com/@typescript%2ftypescript-linux-arm64 cache-miss
+171 silly fetch manifest @typescript/typescript-darwin-x64@7.0.2
+172 silly packumentCache full:https://registry.npmmirror.com/@typescript%2ftypescript-darwin-x64 cache-miss
+173 silly fetch manifest @typescript/typescript-darwin-arm64@7.0.2
+174 silly packumentCache full:https://registry.npmmirror.com/@typescript%2ftypescript-darwin-arm64 cache-miss
+175 silly fetch manifest @typescript/typescript-aix-ppc64@7.0.2
+176 silly packumentCache full:https://registry.npmmirror.com/@typescript%2ftypescript-aix-ppc64 cache-miss
+177 silly fetch manifest @typescript/typescript-freebsd-arm64@7.0.2
+178 silly packumentCache full:https://registry.npmmirror.com/@typescript%2ftypescript-freebsd-arm64 cache-miss
+179 silly fetch manifest @typescript/typescript-freebsd-x64@7.0.2
+180 silly packumentCache full:https://registry.npmmirror.com/@typescript%2ftypescript-freebsd-x64 cache-miss
+181 silly fetch manifest @typescript/typescript-linux-loong64@7.0.2
+182 silly packumentCache full:https://registry.npmmirror.com/@typescript%2ftypescript-linux-loong64 cache-miss
+183 http fetch GET 200 https://registry.npmmirror.com/@typescript%2ftypescript-freebsd-x64 1784ms (cache miss)
+184 silly packumentCache full:https://registry.npmmirror.com/@typescript%2ftypescript-freebsd-x64 set size:3223 disposed:false
+185 silly fetch manifest @typescript/typescript-linux-mips64el@7.0.2
+186 silly packumentCache full:https://registry.npmmirror.com/@typescript%2ftypescript-linux-mips64el cache-miss
+187 http fetch GET 200 https://registry.npmmirror.com/@typescript%2ftypescript-aix-ppc64 1787ms (cache miss)
+188 silly packumentCache full:https://registry.npmmirror.com/@typescript%2ftypescript-aix-ppc64 set size:3237 disposed:false
+189 silly fetch manifest @typescript/typescript-linux-ppc64@7.0.2
+190 silly packumentCache full:https://registry.npmmirror.com/@typescript%2ftypescript-linux-ppc64 cache-miss
+191 http fetch GET 200 https://registry.npmmirror.com/@typescript%2ftypescript-linux-loong64 1935ms (cache miss)
+192 silly packumentCache full:https://registry.npmmirror.com/@typescript%2ftypescript-linux-loong64 set size:3244 disposed:false
+193 silly fetch manifest @typescript/typescript-linux-riscv64@7.0.2
+194 silly packumentCache full:https://registry.npmmirror.com/@typescript%2ftypescript-linux-riscv64 cache-miss
+195 http fetch GET 200 https://registry.npmmirror.com/@typescript%2ftypescript-freebsd-arm64 1940ms (cache miss)
+196 silly packumentCache full:https://registry.npmmirror.com/@typescript%2ftypescript-freebsd-arm64 set size:3242 disposed:false
+197 silly fetch manifest @typescript/typescript-linux-s390x@7.0.2
+198 silly packumentCache full:https://registry.npmmirror.com/@typescript%2ftypescript-linux-s390x cache-miss
+199 http fetch GET 200 https://registry.npmmirror.com/@typescript%2ftypescript-linux-x64 2352ms (cache miss)
+200 silly packumentCache full:https://registry.npmmirror.com/@typescript%2ftypescript-linux-x64 set size:67228 disposed:false
+201 silly fetch manifest @typescript/typescript-netbsd-arm64@7.0.2
+202 silly packumentCache full:https://registry.npmmirror.com/@typescript%2ftypescript-netbsd-arm64 cache-miss
+203 http fetch GET 200 https://registry.npmmirror.com/@typescript%2ftypescript-win32-x64 2664ms (cache miss)
+204 silly packumentCache full:https://registry.npmmirror.com/@typescript%2ftypescript-win32-x64 set size:66504 disposed:false
+205 silly fetch manifest @typescript/typescript-netbsd-x64@7.0.2
+206 silly packumentCache full:https://registry.npmmirror.com/@typescript%2ftypescript-netbsd-x64 cache-miss
+207 http fetch GET 200 https://registry.npmmirror.com/@typescript%2ftypescript-win32-arm64 2667ms (cache miss)
+208 silly packumentCache full:https://registry.npmmirror.com/@typescript%2ftypescript-win32-arm64 set size:63330 disposed:false
+209 silly fetch manifest @typescript/typescript-openbsd-arm64@7.0.2
+210 silly packumentCache full:https://registry.npmmirror.com/@typescript%2ftypescript-openbsd-arm64 cache-miss
+211 http fetch GET 200 https://registry.npmmirror.com/@typescript%2ftypescript-linux-arm 2858ms (cache miss)
+212 silly packumentCache full:https://registry.npmmirror.com/@typescript%2ftypescript-linux-arm set size:63531 disposed:false
+213 silly fetch manifest @typescript/typescript-openbsd-x64@7.0.2
+214 silly packumentCache full:https://registry.npmmirror.com/@typescript%2ftypescript-openbsd-x64 cache-miss
+215 http fetch GET 200 https://registry.npmmirror.com/@typescript%2ftypescript-darwin-x64 2862ms (cache miss)
+216 silly packumentCache full:https://registry.npmmirror.com/@typescript%2ftypescript-darwin-x64 set size:63266 disposed:false
+217 silly fetch manifest @typescript/typescript-sunos-x64@7.0.2
+218 silly packumentCache full:https://registry.npmmirror.com/@typescript%2ftypescript-sunos-x64 cache-miss
+219 http fetch GET 200 https://registry.npmmirror.com/@typescript%2ftypescript-darwin-arm64 2981ms (cache miss)
+220 silly packumentCache full:https://registry.npmmirror.com/@typescript%2ftypescript-darwin-arm64 set size:67475 disposed:false
+221 silly fetch manifest postcss@^8.5.34
+222 silly packumentCache full:https://registry.npmmirror.com/postcss cache-hit
+223 silly fetch manifest rolldown@~1.3.4
+224 silly packumentCache full:https://registry.npmmirror.com/rolldown cache-miss
+225 http fetch GET 200 https://registry.npmmirror.com/@typescript%2ftypescript-linux-arm64 2984ms (cache miss)
+226 silly packumentCache full:https://registry.npmmirror.com/@typescript%2ftypescript-linux-arm64 set size:67240 disposed:false
+227 silly fetch manifest picomatch@^4.0.7
+228 silly packumentCache full:https://registry.npmmirror.com/picomatch cache-miss
+229 http fetch GET 200 https://registry.npmmirror.com/@typescript%2ftypescript-linux-mips64el 2133ms (cache miss)
+230 silly packumentCache full:https://registry.npmmirror.com/@typescript%2ftypescript-linux-mips64el set size:3244 disposed:false
+231 silly fetch manifest tinyglobby@^0.2.17
+232 silly packumentCache full:https://registry.npmmirror.com/tinyglobby cache-miss
+233 http fetch GET 200 https://registry.npmmirror.com/@typescript%2ftypescript-linux-ppc64 2137ms (cache miss)
+234 silly packumentCache full:https://registry.npmmirror.com/@typescript%2ftypescript-linux-ppc64 set size:3240 disposed:false
+235 silly fetch manifest lightningcss@^1.33.0
+236 silly packumentCache full:https://registry.npmmirror.com/lightningcss cache-miss
+237 http fetch GET 200 https://registry.npmmirror.com/@typescript%2ftypescript-linux-riscv64 2253ms (cache miss)
+238 silly packumentCache full:https://registry.npmmirror.com/@typescript%2ftypescript-linux-riscv64 set size:3250 disposed:false
+239 silly fetch manifest fsevents@~2.3.3
+240 silly packumentCache full:https://registry.npmmirror.com/fsevents cache-miss
+241 http fetch GET 200 https://registry.npmmirror.com/@typescript%2ftypescript-linux-s390x 2348ms (cache miss)
+242 silly packumentCache full:https://registry.npmmirror.com/@typescript%2ftypescript-linux-s390x set size:3246 disposed:false
+243 silly fetch manifest napi-windows-process-start-time@^0.1.0
+244 silly packumentCache full:https://registry.npmmirror.com/napi-windows-process-start-time cache-miss
+245 http fetch GET 200 https://registry.npmmirror.com/@typescript%2ftypescript-netbsd-arm64 1954ms (cache miss)
+246 silly packumentCache full:https://registry.npmmirror.com/@typescript%2ftypescript-netbsd-arm64 set size:3233 disposed:false
+247 http fetch GET 200 https://registry.npmmirror.com/@typescript%2ftypescript-netbsd-x64 1652ms (cache miss)
+248 silly packumentCache full:https://registry.npmmirror.com/@typescript%2ftypescript-netbsd-x64 set size:3236 disposed:false
+249 http fetch GET 200 https://registry.npmmirror.com/@typescript%2ftypescript-openbsd-arm64 1652ms (cache miss)
+250 silly packumentCache full:https://registry.npmmirror.com/@typescript%2ftypescript-openbsd-arm64 set size:3259 disposed:false
+251 http fetch GET 200 https://registry.npmmirror.com/@typescript%2ftypescript-sunos-x64 1574ms (cache miss)
+252 silly packumentCache full:https://registry.npmmirror.com/@typescript%2ftypescript-sunos-x64 set size:3209 disposed:false
+253 http fetch GET 200 https://registry.npmmirror.com/@typescript%2ftypescript-openbsd-x64 1586ms (cache miss)
+254 silly packumentCache full:https://registry.npmmirror.com/@typescript%2ftypescript-openbsd-x64 set size:3228 disposed:false
+255 http cache https://registry.npmmirror.com/fsevents 357ms (cache hit)
+256 silly packumentCache full:https://registry.npmmirror.com/fsevents set size:122258 disposed:false
+257 http fetch GET 200 https://registry.npmmirror.com/picomatch 1636ms (cache miss)
+258 silly packumentCache full:https://registry.npmmirror.com/picomatch set size:24788 disposed:false
+259 http fetch GET 200 https://registry.npmmirror.com/tinyglobby 704ms (cache miss)
+260 silly packumentCache full:https://registry.npmmirror.com/tinyglobby set size:11023 disposed:false
+261 http fetch GET 200 https://registry.npmmirror.com/napi-windows-process-start-time 420ms (cache miss)
+262 silly packumentCache full:https://registry.npmmirror.com/napi-windows-process-start-time set size:3239 disposed:false
+263 http fetch GET 200 https://registry.npmmirror.com/lightningcss 796ms (cache miss)
+264 silly packumentCache full:https://registry.npmmirror.com/lightningcss set size:32915 disposed:false
+265 http fetch GET 200 https://registry.npmmirror.com/rolldown 2161ms (cache miss)
+266 silly packumentCache full:https://registry.npmmirror.com/rolldown set size:423941 disposed:false
+267 silly placeDep ROOT @typescript/typescript-aix-ppc64@7.0.2 OK for: typescript@7.0.2 want: 7.0.2
+268 silly placeDep ROOT @typescript/typescript-darwin-arm64@7.0.2 OK for: typescript@7.0.2 want: 7.0.2
+269 silly placeDep ROOT @typescript/typescript-darwin-x64@7.0.2 OK for: typescript@7.0.2 want: 7.0.2
+270 silly placeDep ROOT @typescript/typescript-freebsd-arm64@7.0.2 OK for: typescript@7.0.2 want: 7.0.2
+271 silly placeDep ROOT @typescript/typescript-freebsd-x64@7.0.2 OK for: typescript@7.0.2 want: 7.0.2
+272 silly placeDep ROOT @typescript/typescript-linux-arm@7.0.2 OK for: typescript@7.0.2 want: 7.0.2
+273 silly placeDep ROOT @typescript/typescript-linux-arm64@7.0.2 OK for: typescript@7.0.2 want: 7.0.2
+274 silly placeDep ROOT @typescript/typescript-linux-loong64@7.0.2 OK for: typescript@7.0.2 want: 7.0.2
+275 silly placeDep ROOT @typescript/typescript-linux-mips64el@7.0.2 OK for: typescript@7.0.2 want: 7.0.2
+276 silly placeDep ROOT @typescript/typescript-linux-ppc64@7.0.2 OK for: typescript@7.0.2 want: 7.0.2
+277 silly placeDep ROOT @typescript/typescript-linux-riscv64@7.0.2 OK for: typescript@7.0.2 want: 7.0.2
+278 silly placeDep ROOT @typescript/typescript-linux-s390x@7.0.2 OK for: typescript@7.0.2 want: 7.0.2
+279 silly placeDep ROOT @typescript/typescript-linux-x64@7.0.2 OK for: typescript@7.0.2 want: 7.0.2
+280 silly placeDep ROOT @typescript/typescript-netbsd-arm64@7.0.2 OK for: typescript@7.0.2 want: 7.0.2
+281 silly placeDep ROOT @typescript/typescript-netbsd-x64@7.0.2 OK for: typescript@7.0.2 want: 7.0.2
+282 silly placeDep ROOT @typescript/typescript-openbsd-arm64@7.0.2 OK for: typescript@7.0.2 want: 7.0.2
+283 silly placeDep ROOT @typescript/typescript-openbsd-x64@7.0.2 OK for: typescript@7.0.2 want: 7.0.2
+284 silly placeDep ROOT @typescript/typescript-sunos-x64@7.0.2 OK for: typescript@7.0.2 want: 7.0.2
+285 silly placeDep ROOT @typescript/typescript-win32-arm64@7.0.2 OK for: typescript@7.0.2 want: 7.0.2
+286 silly placeDep ROOT @typescript/typescript-win32-x64@7.0.2 OK for: typescript@7.0.2 want: 7.0.2
+287 silly placeDep ROOT fsevents@2.3.3 OK for: vite@8.4.1 want: ~2.3.3
+288 silly placeDep ROOT lightningcss@1.33.0 OK for: vite@8.4.1 want: ^1.33.0
+289 silly placeDep ROOT napi-windows-process-start-time@0.1.0 OK for: vite@8.4.1 want: ^0.1.0
+290 silly placeDep ROOT picomatch@4.0.7 OK for: vite@8.4.1 want: ^4.0.7
+291 silly placeDep ROOT postcss@8.5.34 OK for: vite@8.4.1 want: ^8.5.34
+292 silly placeDep ROOT rolldown@1.3.4 OK for: vite@8.4.1 want: ~1.3.4
+293 silly placeDep ROOT tinyglobby@0.2.17 OK for: vite@8.4.1 want: ^0.2.17
+294 silly fetch manifest detect-libc@^2.0.3
+295 silly packumentCache full:https://registry.npmmirror.com/detect-libc cache-miss
+296 silly fetch manifest lightningcss-darwin-x64@1.33.0
+297 silly packumentCache full:https://registry.npmmirror.com/lightningcss-darwin-x64 cache-miss
+298 silly fetch manifest lightningcss-linux-x64-gnu@1.33.0
+299 silly packumentCache full:https://registry.npmmirror.com/lightningcss-linux-x64-gnu cache-miss
+300 silly fetch manifest lightningcss-win32-x64-msvc@1.33.0
+301 silly packumentCache full:https://registry.npmmirror.com/lightningcss-win32-x64-msvc cache-miss
+302 silly fetch manifest lightningcss-win32-arm64-msvc@1.33.0
+303 silly packumentCache full:https://registry.npmmirror.com/lightningcss-win32-arm64-msvc cache-miss
+304 silly fetch manifest lightningcss-darwin-arm64@1.33.0
+305 silly packumentCache full:https://registry.npmmirror.com/lightningcss-darwin-arm64 cache-miss
+306 silly fetch manifest lightningcss-linux-arm64-gnu@1.33.0
+307 silly packumentCache full:https://registry.npmmirror.com/lightningcss-linux-arm64-gnu cache-miss
+308 silly fetch manifest lightningcss-linux-arm-gnueabihf@1.33.0
+309 silly packumentCache full:https://registry.npmmirror.com/lightningcss-linux-arm-gnueabihf cache-miss
+310 silly fetch manifest lightningcss-linux-arm64-musl@1.33.0
+311 silly packumentCache full:https://registry.npmmirror.com/lightningcss-linux-arm64-musl cache-miss
+312 silly fetch manifest lightningcss-linux-x64-musl@1.33.0
+313 silly packumentCache full:https://registry.npmmirror.com/lightningcss-linux-x64-musl cache-miss
+314 silly fetch manifest lightningcss-freebsd-x64@1.33.0
+315 silly packumentCache full:https://registry.npmmirror.com/lightningcss-freebsd-x64 cache-miss
+316 http fetch GET 200 https://registry.npmmirror.com/detect-libc 1470ms (cache miss)
+317 silly packumentCache full:https://registry.npmmirror.com/detect-libc set size:10958 disposed:false
+318 silly fetch manifest lightningcss-android-arm64@1.33.0
+319 silly packumentCache full:https://registry.npmmirror.com/lightningcss-android-arm64 cache-miss
+320 http fetch GET 200 https://registry.npmmirror.com/lightningcss-freebsd-x64 1528ms (cache miss)
+321 silly packumentCache full:https://registry.npmmirror.com/lightningcss-freebsd-x64 set size:9744 disposed:false
+322 silly fetch manifest nanoid@^3.3.20
+323 silly packumentCache full:https://registry.npmmirror.com/nanoid cache-miss
+324 http fetch GET 200 https://registry.npmmirror.com/lightningcss-win32-arm64-msvc 1530ms (cache miss)
+325 silly packumentCache full:https://registry.npmmirror.com/lightningcss-win32-arm64-msvc set size:6252 disposed:false
+326 silly fetch manifest picocolors@^1.1.1
+327 silly packumentCache full:https://registry.npmmirror.com/picocolors cache-miss
+328 http fetch GET 200 https://registry.npmmirror.com/lightningcss-darwin-arm64 1647ms (cache miss)
+329 silly packumentCache full:https://registry.npmmirror.com/lightningcss-darwin-arm64 set size:21170 disposed:false
+330 silly fetch manifest source-map-js@^1.2.4
+331 silly packumentCache full:https://registry.npmmirror.com/source-map-js cache-miss
+332 http fetch GET 200 https://registry.npmmirror.com/lightningcss-win32-x64-msvc 1651ms (cache miss)
+333 silly packumentCache full:https://registry.npmmirror.com/lightningcss-win32-x64-msvc set size:21290 disposed:false
+334 silly fetch manifest @oxc-project/types@=0.160.0
+335 silly packumentCache full:https://registry.npmmirror.com/@oxc-project%2ftypes cache-miss
+336 http fetch GET 200 https://registry.npmmirror.com/lightningcss-linux-arm64-musl 1663ms (cache miss)
+337 silly packumentCache full:https://registry.npmmirror.com/lightningcss-linux-arm64-musl set size:21504 disposed:false
+338 silly fetch manifest @rolldown/pluginutils@^1.0.0
+339 silly packumentCache full:https://registry.npmmirror.com/@rolldown%2fpluginutils cache-miss
+340 http fetch GET 200 https://registry.npmmirror.com/lightningcss-linux-x64-musl 1737ms (cache miss)
+341 silly packumentCache full:https://registry.npmmirror.com/lightningcss-linux-x64-musl set size:21742 disposed:false
+342 silly fetch manifest @rolldown/binding-darwin-x64@1.3.4
+343 silly packumentCache full:https://registry.npmmirror.com/@rolldown%2fbinding-darwin-x64 cache-miss
+344 http fetch GET 200 https://registry.npmmirror.com/lightningcss-linux-arm-gnueabihf 1856ms (cache miss)
+345 silly packumentCache full:https://registry.npmmirror.com/lightningcss-linux-arm-gnueabihf set size:21566 disposed:false
+346 silly fetch manifest @rolldown/binding-freebsd-x64@1.3.4
+347 silly packumentCache full:https://registry.npmmirror.com/@rolldown%2fbinding-freebsd-x64 cache-miss
+348 http fetch GET 200 https://registry.npmmirror.com/lightningcss-linux-x64-gnu 1859ms (cache miss)
+349 silly packumentCache full:https://registry.npmmirror.com/lightningcss-linux-x64-gnu set size:21440 disposed:false
+350 silly fetch manifest @rolldown/binding-wasm32-wasi@1.3.4
+351 silly packumentCache full:https://registry.npmmirror.com/@rolldown%2fbinding-wasm32-wasi cache-miss
+352 http fetch GET 200 https://registry.npmmirror.com/lightningcss-darwin-x64 1860ms (cache miss)
+353 silly packumentCache full:https://registry.npmmirror.com/lightningcss-darwin-x64 set size:21278 disposed:false
+354 silly fetch manifest @rolldown/binding-darwin-arm64@1.3.4
+355 silly packumentCache full:https://registry.npmmirror.com/@rolldown%2fbinding-darwin-arm64 cache-miss
+356 http fetch GET 200 https://registry.npmmirror.com/lightningcss-linux-arm64-gnu 2112ms (cache miss)
+357 silly packumentCache full:https://registry.npmmirror.com/lightningcss-linux-arm64-gnu set size:21482 disposed:false
+358 silly fetch manifest @rolldown/binding-android-arm64@1.3.4
+359 silly packumentCache full:https://registry.npmmirror.com/@rolldown%2fbinding-android-arm64 cache-miss
+360 http cache https://registry.npmmirror.com/nanoid 1143ms (cache hit)
+361 silly packumentCache full:https://registry.npmmirror.com/nanoid set size:293241 disposed:false
+362 silly fetch manifest @rolldown/binding-linux-x64-gnu@1.3.4
+363 silly packumentCache full:https://registry.npmmirror.com/@rolldown%2fbinding-linux-x64-gnu cache-miss
+364 http fetch GET 200 https://registry.npmmirror.com/lightningcss-android-arm64 1238ms (cache miss)
+365 silly packumentCache full:https://registry.npmmirror.com/lightningcss-android-arm64 set size:2598 disposed:false
+366 silly fetch manifest @rolldown/binding-linux-x64-musl@1.3.4
+367 silly packumentCache full:https://registry.npmmirror.com/@rolldown%2fbinding-linux-x64-musl cache-miss
+368 http fetch GET 200 https://registry.npmmirror.com/picocolors 1370ms (cache miss)
+369 silly packumentCache full:https://registry.npmmirror.com/picocolors set size:4040 disposed:false
+370 silly fetch manifest @rolldown/binding-win32-x64-msvc@1.3.4
+371 silly packumentCache full:https://registry.npmmirror.com/@rolldown%2fbinding-win32-x64-msvc cache-miss
+372 http fetch GET 200 https://registry.npmmirror.com/@oxc-project%2ftypes 1510ms (cache miss)
+373 silly packumentCache full:https://registry.npmmirror.com/@oxc-project%2ftypes set size:54969 disposed:false
+374 silly fetch manifest @rolldown/binding-linux-arm64-gnu@1.3.4
+375 silly packumentCache full:https://registry.npmmirror.com/@rolldown%2fbinding-linux-arm64-gnu cache-miss
+376 http fetch GET 200 https://registry.npmmirror.com/@rolldown%2fpluginutils 1599ms (cache miss)
+377 silly packumentCache full:https://registry.npmmirror.com/@rolldown%2fpluginutils set size:50543 disposed:false
+378 silly fetch manifest @rolldown/binding-linux-ppc64-gnu@1.3.4
+379 silly packumentCache full:https://registry.npmmirror.com/@rolldown%2fbinding-linux-ppc64-gnu cache-miss
+380 http fetch GET 200 https://registry.npmmirror.com/source-map-js 1617ms (cache miss)
+381 silly packumentCache full:https://registry.npmmirror.com/source-map-js set size:17696 disposed:false
+382 silly fetch manifest @rolldown/binding-linux-s390x-gnu@1.3.4
+383 silly packumentCache full:https://registry.npmmirror.com/@rolldown%2fbinding-linux-s390x-gnu cache-miss
+384 http fetch GET 200 https://registry.npmmirror.com/@rolldown%2fbinding-android-arm64 1161ms (cache miss)
+385 silly packumentCache full:https://registry.npmmirror.com/@rolldown%2fbinding-android-arm64 set size:40967 disposed:false
+386 silly fetch manifest @rolldown/binding-android-arm-eabi@1.3.4
+387 silly packumentCache full:https://registry.npmmirror.com/@rolldown%2fbinding-android-arm-eabi cache-miss
+388 http fetch GET 200 https://registry.npmmirror.com/@rolldown%2fbinding-darwin-x64 2097ms (cache miss)
+389 silly packumentCache full:https://registry.npmmirror.com/@rolldown%2fbinding-darwin-x64 set size:241742 disposed:false
+390 silly fetch manifest @rolldown/binding-linux-arm64-musl@1.3.4
+391 silly packumentCache full:https://registry.npmmirror.com/@rolldown%2fbinding-linux-arm64-musl cache-miss
+392 http fetch GET 200 https://registry.npmmirror.com/@rolldown%2fbinding-freebsd-x64 1987ms (cache miss)
+393 silly packumentCache full:https://registry.npmmirror.com/@rolldown%2fbinding-freebsd-x64 set size:187406 disposed:false
+394 silly fetch manifest @rolldown/binding-win32-arm64-msvc@1.3.4
+395 silly packumentCache full:https://registry.npmmirror.com/@rolldown%2fbinding-win32-arm64-msvc cache-miss
+396 http fetch GET 200 https://registry.npmmirror.com/@rolldown%2fbinding-wasm32-wasi 1995ms (cache miss)
+397 silly packumentCache full:https://registry.npmmirror.com/@rolldown%2fbinding-wasm32-wasi set size:230883 disposed:false
+398 silly fetch manifest @rolldown/binding-openharmony-arm64@1.3.4
+399 silly packumentCache full:https://registry.npmmirror.com/@rolldown%2fbinding-openharmony-arm64 cache-miss
+400 http fetch GET 200 https://registry.npmmirror.com/@rolldown%2fbinding-darwin-arm64 2187ms (cache miss)
+401 silly packumentCache full:https://registry.npmmirror.com/@rolldown%2fbinding-darwin-arm64 set size:240461 disposed:false
+402 silly fetch manifest @rolldown/binding-linux-arm-gnueabihf@1.3.4
+403 silly packumentCache full:https://registry.npmmirror.com/@rolldown%2fbinding-linux-arm-gnueabihf cache-miss
+404 http fetch GET 200 https://registry.npmmirror.com/@rolldown%2fbinding-linux-ppc64-gnu 791ms (cache miss)
+405 silly packumentCache full:https://registry.npmmirror.com/@rolldown%2fbinding-linux-ppc64-gnu set size:22259 disposed:false
+406 silly fetch manifest fdir@^6.5.0
+407 silly packumentCache full:https://registry.npmmirror.com/fdir cache-miss
+408 http fetch GET 200 https://registry.npmmirror.com/@rolldown%2fbinding-android-arm-eabi 783ms (cache miss)
+409 silly packumentCache full:https://registry.npmmirror.com/@rolldown%2fbinding-android-arm-eabi set size:10539 disposed:false
+410 http fetch GET 200 https://registry.npmmirror.com/@rolldown%2fbinding-linux-s390x-gnu 995ms (cache miss)
+411 silly packumentCache full:https://registry.npmmirror.com/@rolldown%2fbinding-linux-s390x-gnu set size:22214 disposed:false
+412 http fetch GET 200 https://registry.npmmirror.com/@rolldown%2fbinding-linux-x64-gnu 1915ms (cache miss)
+413 silly packumentCache full:https://registry.npmmirror.com/@rolldown%2fbinding-linux-x64-gnu set size:241391 disposed:false
+414 http fetch GET 200 https://registry.npmmirror.com/@rolldown%2fbinding-linux-x64-musl 1888ms (cache miss)
+415 silly packumentCache full:https://registry.npmmirror.com/@rolldown%2fbinding-linux-x64-musl set size:242420 disposed:false
+416 http fetch GET 200 https://registry.npmmirror.com/@rolldown%2fbinding-win32-x64-msvc 1702ms (cache miss)
+417 silly packumentCache full:https://registry.npmmirror.com/@rolldown%2fbinding-win32-x64-msvc set size:242395 disposed:false
+418 http fetch GET 200 https://registry.npmmirror.com/@rolldown%2fbinding-openharmony-arm64 872ms (cache miss)
+419 silly packumentCache full:https://registry.npmmirror.com/@rolldown%2fbinding-openharmony-arm64 set size:34307 disposed:false
+420 http fetch GET 200 https://registry.npmmirror.com/fdir 704ms (cache miss)
+421 silly packumentCache full:https://registry.npmmirror.com/fdir set size:21942 disposed:false
+422 http fetch GET 200 https://registry.npmmirror.com/@rolldown%2fbinding-linux-arm64-musl 976ms (cache miss)
+423 silly packumentCache full:https://registry.npmmirror.com/@rolldown%2fbinding-linux-arm64-musl set size:242833 disposed:false
+424 http fetch GET 200 https://registry.npmmirror.com/@rolldown%2fbinding-linux-arm64-gnu 1771ms (cache miss)
+425 silly packumentCache full:https://registry.npmmirror.com/@rolldown%2fbinding-linux-arm64-gnu set size:242355 disposed:false
+426 http fetch GET 200 https://registry.npmmirror.com/@rolldown%2fbinding-win32-arm64-msvc 1179ms (cache miss)
+427 silly packumentCache full:https://registry.npmmirror.com/@rolldown%2fbinding-win32-arm64-msvc set size:243655 disposed:false
+428 http fetch GET 200 https://registry.npmmirror.com/@rolldown%2fbinding-linux-arm-gnueabihf 979ms (cache miss)
+429 silly packumentCache full:https://registry.npmmirror.com/@rolldown%2fbinding-linux-arm-gnueabihf set size:243485 disposed:false
+430 silly placeDep ROOT detect-libc@2.1.2 OK for: lightningcss@1.33.0 want: ^2.0.3
+431 silly placeDep ROOT lightningcss-android-arm64@1.33.0 OK for: lightningcss@1.33.0 want: 1.33.0
+432 silly placeDep ROOT lightningcss-darwin-arm64@1.33.0 OK for: lightningcss@1.33.0 want: 1.33.0
+433 silly placeDep ROOT lightningcss-darwin-x64@1.33.0 OK for: lightningcss@1.33.0 want: 1.33.0
+434 silly placeDep ROOT lightningcss-freebsd-x64@1.33.0 OK for: lightningcss@1.33.0 want: 1.33.0
+435 silly placeDep ROOT lightningcss-linux-arm-gnueabihf@1.33.0 OK for: lightningcss@1.33.0 want: 1.33.0
+436 silly placeDep ROOT lightningcss-linux-arm64-gnu@1.33.0 OK for: lightningcss@1.33.0 want: 1.33.0
+437 silly placeDep ROOT lightningcss-linux-arm64-musl@1.33.0 OK for: lightningcss@1.33.0 want: 1.33.0
+438 silly placeDep ROOT lightningcss-linux-x64-gnu@1.33.0 OK for: lightningcss@1.33.0 want: 1.33.0
+439 silly placeDep ROOT lightningcss-linux-x64-musl@1.33.0 OK for: lightningcss@1.33.0 want: 1.33.0
+440 silly placeDep ROOT lightningcss-win32-arm64-msvc@1.33.0 OK for: lightningcss@1.33.0 want: 1.33.0
+441 silly placeDep ROOT lightningcss-win32-x64-msvc@1.33.0 OK for: lightningcss@1.33.0 want: 1.33.0
+442 silly placeDep ROOT nanoid@3.3.20 OK for: postcss@8.5.34 want: ^3.3.20
+443 silly placeDep ROOT picocolors@1.1.1 OK for: postcss@8.5.34 want: ^1.1.1
+444 silly placeDep ROOT source-map-js@1.3.0 OK for: postcss@8.5.34 want: ^1.2.4
+445 silly placeDep ROOT @oxc-project/types@0.160.0 OK for: rolldown@1.3.4 want: =0.160.0
+446 silly placeDep ROOT @rolldown/binding-android-arm-eabi@1.3.4 OK for: rolldown@1.3.4 want: 1.3.4
+447 silly placeDep ROOT @rolldown/binding-android-arm64@1.3.4 OK for: rolldown@1.3.4 want: 1.3.4
+448 silly placeDep ROOT @rolldown/binding-darwin-arm64@1.3.4 OK for: rolldown@1.3.4 want: 1.3.4
+449 silly placeDep ROOT @rolldown/binding-darwin-x64@1.3.4 OK for: rolldown@1.3.4 want: 1.3.4
+450 silly placeDep ROOT @rolldown/binding-freebsd-x64@1.3.4 OK for: rolldown@1.3.4 want: 1.3.4
+451 silly placeDep ROOT @rolldown/binding-linux-arm-gnueabihf@1.3.4 OK for: rolldown@1.3.4 want: 1.3.4
+452 silly placeDep ROOT @rolldown/binding-linux-arm64-gnu@1.3.4 OK for: rolldown@1.3.4 want: 1.3.4
+453 silly placeDep ROOT @rolldown/binding-linux-arm64-musl@1.3.4 OK for: rolldown@1.3.4 want: 1.3.4
+454 silly placeDep ROOT @rolldown/binding-linux-ppc64-gnu@1.3.4 OK for: rolldown@1.3.4 want: 1.3.4
+455 silly placeDep ROOT @rolldown/binding-linux-s390x-gnu@1.3.4 OK for: rolldown@1.3.4 want: 1.3.4
+456 silly placeDep ROOT @rolldown/binding-linux-x64-gnu@1.3.4 OK for: rolldown@1.3.4 want: 1.3.4
+457 silly placeDep ROOT @rolldown/binding-linux-x64-musl@1.3.4 OK for: rolldown@1.3.4 want: 1.3.4
+458 silly placeDep ROOT @rolldown/binding-openharmony-arm64@1.3.4 OK for: rolldown@1.3.4 want: 1.3.4
+459 silly placeDep ROOT @rolldown/binding-wasm32-wasi@1.3.4 OK for: rolldown@1.3.4 want: 1.3.4
+460 silly placeDep ROOT @rolldown/binding-win32-arm64-msvc@1.3.4 OK for: rolldown@1.3.4 want: 1.3.4
+461 silly placeDep ROOT @rolldown/binding-win32-x64-msvc@1.3.4 OK for: rolldown@1.3.4 want: 1.3.4
+462 silly placeDep ROOT @rolldown/pluginutils@1.1.1 OK for: rolldown@1.3.4 want: ^1.0.0
+463 silly fetch manifest picomatch@^4.0.4
+464 silly packumentCache full:https://registry.npmmirror.com/picomatch cache-hit
+465 silly placeDep ROOT fdir@6.5.0 OK for: tinyglobby@0.2.17 want: ^6.5.0
+466 silly reify moves {}
+467 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\47503\workspace\snow-sim\node_modules\@rolldown\binding-win32-arm64-msvc
+468 silly reify mark deleted [
+468 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\47503\\workspace\\snow-sim\\node_modules\\@rolldown\\binding-win32-arm64-msvc'
+468 silly reify ]
+469 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\47503\workspace\snow-sim\node_modules\@rolldown\binding-wasm32-wasi
+470 silly reify mark deleted [
+470 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\47503\\workspace\\snow-sim\\node_modules\\@rolldown\\binding-wasm32-wasi'
+470 silly reify ]
+471 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\47503\workspace\snow-sim\node_modules\@rolldown\binding-openharmony-arm64
+472 silly reify mark deleted [
+472 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\47503\\workspace\\snow-sim\\node_modules\\@rolldown\\binding-openharmony-arm64'
+472 silly reify ]
+473 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\47503\workspace\snow-sim\node_modules\@rolldown\binding-linux-x64-musl
+474 silly reify mark deleted [
+474 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\47503\\workspace\\snow-sim\\node_modules\\@rolldown\\binding-linux-x64-musl'
+474 silly reify ]
+475 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\47503\workspace\snow-sim\node_modules\@rolldown\binding-linux-x64-gnu
+476 silly reify mark deleted [
+476 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\47503\\workspace\\snow-sim\\node_modules\\@rolldown\\binding-linux-x64-gnu'
+476 silly reify ]
+477 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\47503\workspace\snow-sim\node_modules\@rolldown\binding-linux-s390x-gnu
+478 silly reify mark deleted [
+478 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\47503\\workspace\\snow-sim\\node_modules\\@rolldown\\binding-linux-s390x-gnu'
+478 silly reify ]
+479 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\47503\workspace\snow-sim\node_modules\@rolldown\binding-linux-ppc64-gnu
+480 silly reify mark deleted [
+480 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\47503\\workspace\\snow-sim\\node_modules\\@rolldown\\binding-linux-ppc64-gnu'
+480 silly reify ]
+481 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\47503\workspace\snow-sim\node_modules\@rolldown\binding-linux-arm64-musl
+482 silly reify mark deleted [
+482 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\47503\\workspace\\snow-sim\\node_modules\\@rolldown\\binding-linux-arm64-musl'
+482 silly reify ]
+483 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\47503\workspace\snow-sim\node_modules\@rolldown\binding-linux-arm64-gnu
+484 silly reify mark deleted [
+484 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\47503\\workspace\\snow-sim\\node_modules\\@rolldown\\binding-linux-arm64-gnu'
+484 silly reify ]
+485 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\47503\workspace\snow-sim\node_modules\@rolldown\binding-linux-arm-gnueabihf
+486 silly reify mark deleted [
+486 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\47503\\workspace\\snow-sim\\node_modules\\@rolldown\\binding-linux-arm-gnueabihf'
+486 silly reify ]
+487 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\47503\workspace\snow-sim\node_modules\@rolldown\binding-freebsd-x64
+488 silly reify mark deleted [
+488 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\47503\\workspace\\snow-sim\\node_modules\\@rolldown\\binding-freebsd-x64'
+488 silly reify ]
+489 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\47503\workspace\snow-sim\node_modules\@rolldown\binding-darwin-x64
+490 silly reify mark deleted [
+490 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\47503\\workspace\\snow-sim\\node_modules\\@rolldown\\binding-darwin-x64'
+490 silly reify ]
+491 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\47503\workspace\snow-sim\node_modules\@rolldown\binding-darwin-arm64
+492 silly reify mark deleted [
+492 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\47503\\workspace\\snow-sim\\node_modules\\@rolldown\\binding-darwin-arm64'
+492 silly reify ]
+493 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\47503\workspace\snow-sim\node_modules\@rolldown\binding-android-arm64
+494 silly reify mark deleted [
+494 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\47503\\workspace\\snow-sim\\node_modules\\@rolldown\\binding-android-arm64'
+494 silly reify ]
+495 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\47503\workspace\snow-sim\node_modules\@rolldown\binding-android-arm-eabi
+496 silly reify mark deleted [
+496 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\47503\\workspace\\snow-sim\\node_modules\\@rolldown\\binding-android-arm-eabi'
+496 silly reify ]
+497 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\47503\workspace\snow-sim\node_modules\lightningcss-win32-arm64-msvc
+498 silly reify mark deleted [
+498 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\47503\\workspace\\snow-sim\\node_modules\\lightningcss-win32-arm64-msvc'
+498 silly reify ]
+499 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\47503\workspace\snow-sim\node_modules\lightningcss-linux-x64-musl
+500 silly reify mark deleted [
+500 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\47503\\workspace\\snow-sim\\node_modules\\lightningcss-linux-x64-musl'
+500 silly reify ]
+501 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\47503\workspace\snow-sim\node_modules\lightningcss-linux-x64-gnu
+502 silly reify mark deleted [
+502 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\47503\\workspace\\snow-sim\\node_modules\\lightningcss-linux-x64-gnu'
+502 silly reify ]
+503 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\47503\workspace\snow-sim\node_modules\lightningcss-linux-arm64-musl
+504 silly reify mark deleted [
+504 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\47503\\workspace\\snow-sim\\node_modules\\lightningcss-linux-arm64-musl'
+504 silly reify ]
+505 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\47503\workspace\snow-sim\node_modules\lightningcss-linux-arm64-gnu
+506 silly reify mark deleted [
+506 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\47503\\workspace\\snow-sim\\node_modules\\lightningcss-linux-arm64-gnu'
+506 silly reify ]
+507 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\47503\workspace\snow-sim\node_modules\lightningcss-linux-arm-gnueabihf
+508 silly reify mark deleted [
+508 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\47503\\workspace\\snow-sim\\node_modules\\lightningcss-linux-arm-gnueabihf'
+508 silly reify ]
+509 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\47503\workspace\snow-sim\node_modules\lightningcss-freebsd-x64
+510 silly reify mark deleted [
+510 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\47503\\workspace\\snow-sim\\node_modules\\lightningcss-freebsd-x64'
+510 silly reify ]
+511 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\47503\workspace\snow-sim\node_modules\lightningcss-darwin-x64
+512 silly reify mark deleted [
+512 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\47503\\workspace\\snow-sim\\node_modules\\lightningcss-darwin-x64'
+512 silly reify ]
+513 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\47503\workspace\snow-sim\node_modules\lightningcss-darwin-arm64
+514 silly reify mark deleted [
+514 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\47503\\workspace\\snow-sim\\node_modules\\lightningcss-darwin-arm64'
+514 silly reify ]
+515 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\47503\workspace\snow-sim\node_modules\lightningcss-android-arm64
+516 silly reify mark deleted [
+516 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\47503\\workspace\\snow-sim\\node_modules\\lightningcss-android-arm64'
+516 silly reify ]
+517 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\47503\workspace\snow-sim\node_modules\fsevents
+518 silly reify mark deleted [
+518 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\47503\\workspace\\snow-sim\\node_modules\\fsevents'
+518 silly reify ]
+519 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\47503\workspace\snow-sim\node_modules\@typescript\typescript-win32-arm64
+520 silly reify mark deleted [
+520 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\47503\\workspace\\snow-sim\\node_modules\\@typescript\\typescript-win32-arm64'
+520 silly reify ]
+521 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\47503\workspace\snow-sim\node_modules\@typescript\typescript-sunos-x64
+522 silly reify mark deleted [
+522 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\47503\\workspace\\snow-sim\\node_modules\\@typescript\\typescript-sunos-x64'
+522 silly reify ]
+523 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\47503\workspace\snow-sim\node_modules\@typescript\typescript-openbsd-x64
+524 silly reify mark deleted [
+524 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\47503\\workspace\\snow-sim\\node_modules\\@typescript\\typescript-openbsd-x64'
+524 silly reify ]
+525 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\47503\workspace\snow-sim\node_modules\@typescript\typescript-openbsd-arm64
+526 silly reify mark deleted [
+526 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\47503\\workspace\\snow-sim\\node_modules\\@typescript\\typescript-openbsd-arm64'
+526 silly reify ]
+527 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\47503\workspace\snow-sim\node_modules\@typescript\typescript-netbsd-x64
+528 silly reify mark deleted [
+528 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\47503\\workspace\\snow-sim\\node_modules\\@typescript\\typescript-netbsd-x64'
+528 silly reify ]
+529 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\47503\workspace\snow-sim\node_modules\@typescript\typescript-netbsd-arm64
+530 silly reify mark deleted [
+530 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\47503\\workspace\\snow-sim\\node_modules\\@typescript\\typescript-netbsd-arm64'
+530 silly reify ]
+531 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\47503\workspace\snow-sim\node_modules\@typescript\typescript-linux-x64
+532 silly reify mark deleted [
+532 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\47503\\workspace\\snow-sim\\node_modules\\@typescript\\typescript-linux-x64'
+532 silly reify ]
+533 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\47503\workspace\snow-sim\node_modules\@typescript\typescript-linux-s390x
+534 silly reify mark deleted [
+534 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\47503\\workspace\\snow-sim\\node_modules\\@typescript\\typescript-linux-s390x'
+534 silly reify ]
+535 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\47503\workspace\snow-sim\node_modules\@typescript\typescript-linux-riscv64
+536 silly reify mark deleted [
+536 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\47503\\workspace\\snow-sim\\node_modules\\@typescript\\typescript-linux-riscv64'
+536 silly reify ]
+537 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\47503\workspace\snow-sim\node_modules\@typescript\typescript-linux-ppc64
+538 silly reify mark deleted [
+538 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\47503\\workspace\\snow-sim\\node_modules\\@typescript\\typescript-linux-ppc64'
+538 silly reify ]
+539 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\47503\workspace\snow-sim\node_modules\@typescript\typescript-linux-mips64el
+540 silly reify mark deleted [
+540 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\47503\\workspace\\snow-sim\\node_modules\\@typescript\\typescript-linux-mips64el'
+540 silly reify ]
+541 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\47503\workspace\snow-sim\node_modules\@typescript\typescript-linux-loong64
+542 silly reify mark deleted [
+542 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\47503\\workspace\\snow-sim\\node_modules\\@typescript\\typescript-linux-loong64'
+542 silly reify ]
+543 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\47503\workspace\snow-sim\node_modules\@typescript\typescript-linux-arm64
+544 silly reify mark deleted [
+544 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\47503\\workspace\\snow-sim\\node_modules\\@typescript\\typescript-linux-arm64'
+544 silly reify ]
+545 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\47503\workspace\snow-sim\node_modules\@typescript\typescript-linux-arm
+546 silly reify mark deleted [
+546 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\47503\\workspace\\snow-sim\\node_modules\\@typescript\\typescript-linux-arm'
+546 silly reify ]
+547 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\47503\workspace\snow-sim\node_modules\@typescript\typescript-freebsd-x64
+548 silly reify mark deleted [
+548 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\47503\\workspace\\snow-sim\\node_modules\\@typescript\\typescript-freebsd-x64'
+548 silly reify ]
+549 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\47503\workspace\snow-sim\node_modules\@typescript\typescript-freebsd-arm64
+550 silly reify mark deleted [
+550 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\47503\\workspace\\snow-sim\\node_modules\\@typescript\\typescript-freebsd-arm64'
+550 silly reify ]
+551 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\47503\workspace\snow-sim\node_modules\@typescript\typescript-darwin-x64
+552 silly reify mark deleted [
+552 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\47503\\workspace\\snow-sim\\node_modules\\@typescript\\typescript-darwin-x64'
+552 silly reify ]
+553 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\47503\workspace\snow-sim\node_modules\@typescript\typescript-darwin-arm64
+554 silly reify mark deleted [
+554 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\47503\\workspace\\snow-sim\\node_modules\\@typescript\\typescript-darwin-arm64'
+554 silly reify ]
+555 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\47503\workspace\snow-sim\node_modules\@typescript\typescript-aix-ppc64
+556 silly reify mark deleted [
+556 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\47503\\workspace\\snow-sim\\node_modules\\@typescript\\typescript-aix-ppc64'
+556 silly reify ]
+557 http cache @rolldown/pluginutils@https://registry.npmmirror.com/@rolldown/pluginutils/-/pluginutils-1.1.1.tgz 0ms (cache hit)
+558 http cache @oxc-project/types@https://registry.npmmirror.com/@oxc-project/types/-/types-0.160.0.tgz 0ms (cache hit)
+559 http cache fdir@https://registry.npmmirror.com/fdir/-/fdir-6.5.0.tgz 0ms (cache hit)
+560 http cache @rolldown/binding-win32-x64-msvc@https://registry.npmmirror.com/@rolldown/binding-win32-x64-msvc/-/binding-win32-x64-msvc-1.3.4.tgz 0ms (cache hit)
+561 http cache picocolors@https://registry.npmmirror.com/picocolors/-/picocolors-1.1.1.tgz 0ms (cache hit)
+562 http cache source-map-js@https://registry.npmmirror.com/source-map-js/-/source-map-js-1.3.0.tgz 0ms (cache hit)
+563 http cache detect-libc@https://registry.npmmirror.com/detect-libc/-/detect-libc-2.1.2.tgz 0ms (cache hit)
+564 http cache lightningcss-win32-x64-msvc@https://registry.npmmirror.com/lightningcss-win32-x64-msvc/-/lightningcss-win32-x64-msvc-1.33.0.tgz 0ms (cache hit)
+565 http cache nanoid@https://registry.npmmirror.com/nanoid/-/nanoid-3.3.20.tgz 0ms (cache hit)
+566 http cache rolldown@https://registry.npmmirror.com/rolldown/-/rolldown-1.3.4.tgz 0ms (cache hit)
+567 http cache tinyglobby@https://registry.npmmirror.com/tinyglobby/-/tinyglobby-0.2.17.tgz 0ms (cache hit)
+568 http cache picomatch@https://registry.npmmirror.com/picomatch/-/picomatch-4.0.7.tgz 0ms (cache hit)
+569 http cache postcss@https://registry.npmmirror.com/postcss/-/postcss-8.5.34.tgz 0ms (cache hit)
+570 http cache @typescript/typescript-win32-x64@https://registry.npmmirror.com/@typescript/typescript-win32-x64/-/typescript-win32-x64-7.0.2.tgz 0ms (cache hit)
+571 http cache lightningcss@https://registry.npmmirror.com/lightningcss/-/lightningcss-1.33.0.tgz 0ms (cache hit)
+572 http cache typescript@https://registry.npmmirror.com/typescript/-/typescript-7.0.2.tgz 0ms (cache hit)
+573 http cache napi-windows-process-start-time@https://registry.npmmirror.com/napi-windows-process-start-time/-/napi-windows-process-start-time-0.1.0.tgz 0ms (cache hit)
+574 silly tarball no local data for @rolldown/pluginutils@https://registry.npmmirror.com/@rolldown/pluginutils/-/pluginutils-1.1.1.tgz. Extracting by manifest.
+575 http cache @webgpu/types@https://registry.npmmirror.com/@webgpu/types/-/types-0.1.74.tgz 0ms (cache hit)
+576 http cache vite@https://registry.npmmirror.com/vite/-/vite-8.4.1.tgz 0ms (cache hit)
+577 silly tarball no local data for @oxc-project/types@https://registry.npmmirror.com/@oxc-project/types/-/types-0.160.0.tgz. Extracting by manifest.
+578 silly tarball no local data for fdir@https://registry.npmmirror.com/fdir/-/fdir-6.5.0.tgz. Extracting by manifest.
+579 silly tarball no local data for @rolldown/binding-win32-x64-msvc@https://registry.npmmirror.com/@rolldown/binding-win32-x64-msvc/-/binding-win32-x64-msvc-1.3.4.tgz. Extracting by manifest.
+580 silly tarball no local data for picocolors@https://registry.npmmirror.com/picocolors/-/picocolors-1.1.1.tgz. Extracting by manifest.
+581 silly tarball no local data for source-map-js@https://registry.npmmirror.com/source-map-js/-/source-map-js-1.3.0.tgz. Extracting by manifest.
+582 silly tarball no local data for detect-libc@https://registry.npmmirror.com/detect-libc/-/detect-libc-2.1.2.tgz. Extracting by manifest.
+583 silly tarball no local data for lightningcss-win32-x64-msvc@https://registry.npmmirror.com/lightningcss-win32-x64-msvc/-/lightningcss-win32-x64-msvc-1.33.0.tgz. Extracting by manifest.
+584 silly tarball no local data for nanoid@https://registry.npmmirror.com/nanoid/-/nanoid-3.3.20.tgz. Extracting by manifest.
+585 silly tarball no local data for rolldown@https://registry.npmmirror.com/rolldown/-/rolldown-1.3.4.tgz. Extracting by manifest.
+586 silly tarball no local data for tinyglobby@https://registry.npmmirror.com/tinyglobby/-/tinyglobby-0.2.17.tgz. Extracting by manifest.
+587 silly tarball no local data for picomatch@https://registry.npmmirror.com/picomatch/-/picomatch-4.0.7.tgz. Extracting by manifest.
+588 silly tarball no local data for postcss@https://registry.npmmirror.com/postcss/-/postcss-8.5.34.tgz. Extracting by manifest.
+589 silly tarball no local data for @typescript/typescript-win32-x64@https://registry.npmmirror.com/@typescript/typescript-win32-x64/-/typescript-win32-x64-7.0.2.tgz. Extracting by manifest.
+590 silly tarball no local data for lightningcss@https://registry.npmmirror.com/lightningcss/-/lightningcss-1.33.0.tgz. Extracting by manifest.
+591 silly tarball no local data for napi-windows-process-start-time@https://registry.npmmirror.com/napi-windows-process-start-time/-/napi-windows-process-start-time-0.1.0.tgz. Extracting by manifest.
+592 silly tarball no local data for typescript@https://registry.npmmirror.com/typescript/-/typescript-7.0.2.tgz. Extracting by manifest.
+593 silly tarball no local data for @webgpu/types@https://registry.npmmirror.com/@webgpu/types/-/types-0.1.74.tgz. Extracting by manifest.
+594 silly tarball no local data for vite@https://registry.npmmirror.com/vite/-/vite-8.4.1.tgz. Extracting by manifest.
+595 http fetch GET 200 https://cdn.npmmirror.com/packages/fdir/6.5.0/fdir-6.5.0.tgz 4655ms (cache miss)
+596 http fetch GET 200 https://cdn.npmmirror.com/packages/%40oxc-project/types/0.160.0/types-0.160.0.tgz 5936ms (cache miss)
+597 http fetch GET 200 https://cdn.npmmirror.com/packages/picocolors/1.1.1/picocolors-1.1.1.tgz 7212ms (cache miss)
+598 http fetch GET 200 https://cdn.npmmirror.com/packages/%40webgpu/types/0.1.74/types-0.1.74.tgz 7726ms (cache miss)
+599 http fetch GET 200 https://cdn.npmmirror.com/packages/tinyglobby/0.2.17/tinyglobby-0.2.17.tgz 7911ms (cache miss)
+600 http fetch GET 200 https://cdn.npmmirror.com/packages/napi-windows-process-start-time/0.1.0/napi-windows-process-start-time-0.1.0.tgz 7996ms (cache miss)
+601 http fetch GET 200 https://cdn.npmmirror.com/packages/%40rolldown/pluginutils/1.1.1/pluginutils-1.1.1.tgz 8781ms (cache miss)
+602 http fetch GET 200 https://cdn.npmmirror.com/packages/detect-libc/2.1.2/detect-libc-2.1.2.tgz 8784ms (cache miss)
+603 http fetch GET 200 https://cdn.npmmirror.com/packages/picomatch/4.0.7/picomatch-4.0.7.tgz 10284ms (cache miss)
+604 http fetch GET 200 https://cdn.npmmirror.com/packages/source-map-js/1.3.0/source-map-js-1.3.0.tgz 13522ms (cache miss)
+605 http fetch GET 200 https://cdn.npmmirror.com/packages/lightningcss/1.33.0/lightningcss-1.33.0.tgz 14542ms (cache miss)
+606 http fetch GET 200 https://cdn.npmmirror.com/packages/nanoid/3.3.20/nanoid-3.3.20.tgz 14795ms (cache miss)
+607 http fetch GET 200 https://cdn.npmmirror.com/packages/postcss/8.5.34/postcss-8.5.34.tgz 21994ms (cache miss)
+608 http fetch GET 200 https://cdn.npmmirror.com/packages/lightningcss-win32-x64-msvc/1.33.0/lightningcss-win32-x64-msvc-1.33.0.tgz 23213ms (cache miss)
+609 http fetch GET 200 https://cdn.npmmirror.com/packages/vite/8.4.1/vite-8.4.1.tgz 24902ms (cache miss)
+610 http fetch GET 200 https://cdn.npmmirror.com/packages/%40rolldown/binding-win32-x64-msvc/1.3.4/binding-win32-x64-msvc-1.3.4.tgz 24961ms (cache miss)
+611 http fetch GET 200 https://cdn.npmmirror.com/packages/rolldown/1.3.4/rolldown-1.3.4.tgz 28839ms (cache miss)
+612 http fetch GET 200 https://cdn.npmmirror.com/packages/%40typescript/typescript-win32-x64/7.0.2/typescript-win32-x64-7.0.2.tgz 52566ms (cache miss)
+613 http fetch GET 200 https://cdn.npmmirror.com/packages/typescript/7.0.2/typescript-7.0.2.tgz 97170ms (cache miss)
+614 silly ADD node_modules/fdir
+615 silly ADD node_modules/@rolldown/pluginutils
+616 silly ADD node_modules/@rolldown/binding-win32-x64-msvc
+617 silly ADD
+618 silly ADD
+619 silly ADD
+620 silly ADD
+621 silly ADD
+622 silly ADD
+623 silly ADD
+624 silly ADD
+625 silly ADD
+626 silly ADD
+627 silly ADD
+628 silly ADD
+629 silly ADD
+630 silly ADD
+631 silly ADD
+632 silly ADD node_modules/@oxc-project/types
+633 silly ADD node_modules/source-map-js
+634 silly ADD node_modules/picocolors
+635 silly ADD node_modules/nanoid
+636 silly ADD node_modules/lightningcss-win32-x64-msvc
+637 silly ADD
+638 silly ADD
+639 silly ADD
+640 silly ADD
+641 silly ADD
+642 silly ADD
+643 silly ADD
+644 silly ADD
+645 silly ADD
+646 silly ADD
+647 silly ADD node_modules/detect-libc
+648 silly ADD node_modules/tinyglobby
+649 silly ADD node_modules/rolldown
+650 silly ADD node_modules/postcss
+651 silly ADD node_modules/picomatch
+652 silly ADD node_modules/napi-windows-process-start-time
+653 silly ADD node_modules/lightningcss
+654 silly ADD
+655 silly ADD node_modules/@typescript/typescript-win32-x64
+656 silly ADD
+657 silly ADD
+658 silly ADD
+659 silly ADD
+660 silly ADD
+661 silly ADD
+662 silly ADD
+663 silly ADD
+664 silly ADD
+665 silly ADD
+666 silly ADD
+667 silly ADD
+668 silly ADD
+669 silly ADD
+670 silly ADD
+671 silly ADD
+672 silly ADD
+673 silly ADD
+674 silly ADD
+675 silly ADD node_modules/vite
+676 silly ADD node_modules/typescript
+677 silly ADD node_modules/@webgpu/types
+678 verbose cwd D:\work\biaozhu\userFeedBack\task-data\47503\workspace\snow-sim
+679 verbose os Windows_NT 10.0.26200
+680 verbose node v22.21.0
+681 verbose npm  v10.9.4
+682 verbose exit 0
+683 info ok

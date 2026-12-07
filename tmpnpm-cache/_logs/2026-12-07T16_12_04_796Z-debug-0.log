@@ -1,0 +1,48 @@
+0 verbose cli D:\install\work\nodejs\node.exe D:\install\work\nodejs\node_modules\npm\bin\npm-cli.js
+1 info using npm@10.9.4
+2 info using node@v22.21.0
+3 silly config load:file:D:\install\work\nodejs\node_modules\npm\npmrc
+4 silly config load:file:D:\work\biaozhu\userFeedBack\task-data\47503\workspace\.npmrc
+5 silly config load:file:C:\Users\Administrator\.npmrc
+6 silly config load:file:C:\Users\Administrator\AppData\Roaming\npm\etc\npmrc
+7 verbose title npm exec @modelcontextprotocol/server-time
+8 verbose argv "exec" "--yes" "--" "@modelcontextprotocol/server-time"
+9 verbose logfile logs-max:10 dir:D:\work\biaozhu\userFeedBack\task-data\47503\workspace\tmpnpm-cache\_logs\2026-12-07T16_12_04_796Z-
+10 verbose logfile D:\work\biaozhu\userFeedBack\task-data\47503\workspace\tmpnpm-cache\_logs\2026-12-07T16_12_04_796Z-debug-0.log
+11 silly logfile done cleaning log files
+12 silly packumentCache heap:4345298944 maxSize:1086324736 maxEntrySize:543162368
+13 http fetch GET 200 https://registry.npmmirror.com/npm 116ms
+14 http fetch GET 404 https://registry.npmjs.org/@modelcontextprotocol%2fserver-time 641ms (cache skip)
+15 http fetch GET 404 https://registry.npmjs.org/@modelcontextprotocol%2fserver-time 312ms (cache skip)
+16 verbose stack HttpErrorGeneral: 404 Not Found - GET https://registry.npmjs.org/@modelcontextprotocol%2fserver-time - Not found
+16 verbose stack     at D:\install\work\nodejs\node_modules\npm\node_modules\npm-registry-fetch\lib\check-response.js:103:15
+16 verbose stack     at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+16 verbose stack     at async RegistryFetcher.packument (D:\install\work\nodejs\node_modules\npm\node_modules\pacote\lib\registry.js:90:19)
+16 verbose stack     at async RegistryFetcher.manifest (D:\install\work\nodejs\node_modules\npm\node_modules\pacote\lib\registry.js:128:23)
+16 verbose stack     at async getManifest (D:\install\work\nodejs\node_modules\npm\node_modules\libnpmexec\lib\index.js:27:22)
+16 verbose stack     at async missingFromTree (D:\install\work\nodejs\node_modules\npm\node_modules\libnpmexec\lib\index.js:60:22)
+16 verbose stack     at async D:\install\work\nodejs\node_modules\npm\node_modules\libnpmexec\lib\index.js:182:32
+16 verbose stack     at async Promise.all (index 0)
+16 verbose stack     at async exec (D:\install\work\nodejs\node_modules\npm\node_modules\libnpmexec\lib\index.js:180:3)
+16 verbose stack     at async Npm.exec (D:\install\work\nodejs\node_modules\npm\lib\npm.js:207:9)
+17 verbose statusCode 404
+18 verbose pkgid @modelcontextprotocol/server-time@*
+19 error code E404
+20 error 404 Not Found - GET https://registry.npmjs.org/@modelcontextprotocol%2fserver-time - Not found
+21 error 404
+22 error 404  '@modelcontextprotocol/server-time@*' is not in this registry.
+23 error 404
+24 error 404 Note that you can also install from a
+25 error 404 tarball, folder, http url, or git url.
+26 verbose cwd D:\work\biaozhu\userFeedBack\task-data\47503\workspace
+27 verbose os Windows_NT 10.0.26200
+28 verbose node v22.21.0
+29 verbose npm  v10.9.4
+30 notice
+30 notice New major version of npm available! 10.9.4 -> 12.2.3
+30 notice Changelog: https://github.com/npm/cli/releases/tag/v12.2.3
+30 notice To update run: npm install -g npm@12.2.3
+30 notice  { force: true, [Symbol(proc-log.meta)]: true }
+31 verbose exit 1
+32 verbose code 1
+33 error A complete log of this run can be found in: D:\work\biaozhu\userFeedBack\task-data\47503\workspace\tmpnpm-cache\_logs\2026-12-07T16_12_04_796Z-debug-0.log

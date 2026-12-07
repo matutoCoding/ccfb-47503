@@ -1,0 +1,520 @@
+0 verbose cli D:\install\work\nodejs\node.exe D:\install\work\nodejs\node_modules\npm\bin\npm-cli.js
+1 info using npm@10.9.4
+2 info using node@v22.21.0
+3 silly config load:file:D:\install\work\nodejs\node_modules\npm\npmrc
+4 silly config load:file:D:\work\biaozhu\userFeedBack\task-data\47503\workspace\snow-sim\.npmrc
+5 silly config load:file:C:\Users\Administrator\.npmrc
+6 silly config load:file:C:\Users\Administrator\AppData\Roaming\npm\etc\npmrc
+7 verbose title npm install tsx
+8 verbose argv "install" "--cache" "../tmpnpm-cache" "--save-dev" "tsx" "--no-audit" "--no-fund"
+9 verbose logfile logs-max:10 dir:D:\work\biaozhu\userFeedBack\task-data\47503\workspace\tmpnpm-cache\_logs\2026-12-07T16_49_04_903Z-
+10 verbose logfile D:\work\biaozhu\userFeedBack\task-data\47503\workspace\tmpnpm-cache\_logs\2026-12-07T16_49_04_903Z-debug-0.log
+11 silly logfile done cleaning log files
+12 silly packumentCache heap:4345298944 maxSize:1086324736 maxEntrySize:543162368
+13 silly idealTree buildDeps
+14 silly fetch manifest tsx@*
+15 silly packumentCache full:https://registry.npmmirror.com/tsx cache-miss
+16 verbose shrinkwrap failed to load node_modules/.package-lock.json out of date, updated: node_modules
+17 http fetch GET 200 https://registry.npmmirror.com/tsx 131ms (cache revalidated)
+18 silly packumentCache full:https://registry.npmmirror.com/tsx set size:366284 disposed:false
+19 silly placeDep ROOT tsx@4.23.15 OK for: snow-sim@1.0.0 want: *
+20 silly fetch manifest esbuild@~0.28.0
+21 silly packumentCache full:https://registry.npmmirror.com/esbuild cache-miss
+22 http fetch GET 200 https://registry.npmmirror.com/esbuild 19ms (cache revalidated)
+23 silly packumentCache full:https://registry.npmmirror.com/esbuild set size:1015340 disposed:false
+24 silly placeDep ROOT esbuild@0.28.2 OK for: tsx@4.23.15 want: ~0.28.0
+25 silly fetch manifest @esbuild/aix-ppc64@0.28.2
+26 silly packumentCache full:https://registry.npmmirror.com/@esbuild%2faix-ppc64 cache-miss
+27 silly fetch manifest @esbuild/linux-arm@0.28.2
+28 silly packumentCache full:https://registry.npmmirror.com/@esbuild%2flinux-arm cache-miss
+29 silly fetch manifest @esbuild/linux-x64@0.28.2
+30 silly packumentCache full:https://registry.npmmirror.com/@esbuild%2flinux-x64 cache-miss
+31 silly fetch manifest @esbuild/sunos-x64@0.28.2
+32 silly packumentCache full:https://registry.npmmirror.com/@esbuild%2fsunos-x64 cache-miss
+33 silly fetch manifest @esbuild/win32-x64@0.28.2
+34 silly packumentCache full:https://registry.npmmirror.com/@esbuild%2fwin32-x64 cache-miss
+35 silly fetch manifest @esbuild/darwin-x64@0.28.2
+36 silly packumentCache full:https://registry.npmmirror.com/@esbuild%2fdarwin-x64 cache-miss
+37 silly fetch manifest @esbuild/linux-ia32@0.28.2
+38 silly packumentCache full:https://registry.npmmirror.com/@esbuild%2flinux-ia32 cache-miss
+39 silly fetch manifest @esbuild/netbsd-x64@0.28.2
+40 silly packumentCache full:https://registry.npmmirror.com/@esbuild%2fnetbsd-x64 cache-miss
+41 silly fetch manifest @esbuild/win32-ia32@0.28.2
+42 silly packumentCache full:https://registry.npmmirror.com/@esbuild%2fwin32-ia32 cache-miss
+43 silly fetch manifest @esbuild/android-arm@0.28.2
+44 silly packumentCache full:https://registry.npmmirror.com/@esbuild%2fandroid-arm cache-miss
+45 silly fetch manifest @esbuild/android-x64@0.28.2
+46 silly packumentCache full:https://registry.npmmirror.com/@esbuild%2fandroid-x64 cache-miss
+47 http fetch GET 200 https://registry.npmmirror.com/@esbuild%2fwin32-x64 50ms (cache revalidated)
+48 silly packumentCache full:https://registry.npmmirror.com/@esbuild%2fwin32-x64 set size:210764 disposed:false
+49 silly fetch manifest @esbuild/freebsd-x64@0.28.2
+50 silly packumentCache full:https://registry.npmmirror.com/@esbuild%2ffreebsd-x64 cache-miss
+51 http fetch GET 200 https://registry.npmmirror.com/@esbuild%2flinux-x64 56ms (cache revalidated)
+52 silly packumentCache full:https://registry.npmmirror.com/@esbuild%2flinux-x64 set size:212300 disposed:false
+53 silly fetch manifest @esbuild/linux-arm64@0.28.2
+54 silly packumentCache full:https://registry.npmmirror.com/@esbuild%2flinux-arm64 cache-miss
+55 http fetch GET 200 https://registry.npmmirror.com/@esbuild%2flinux-arm 62ms (cache revalidated)
+56 silly packumentCache full:https://registry.npmmirror.com/@esbuild%2flinux-arm set size:211954 disposed:false
+57 silly fetch manifest @esbuild/linux-ppc64@0.28.2
+58 silly packumentCache full:https://registry.npmmirror.com/@esbuild%2flinux-ppc64 cache-miss
+59 http fetch GET 200 https://registry.npmmirror.com/@esbuild%2faix-ppc64 63ms (cache revalidated)
+60 silly packumentCache full:https://registry.npmmirror.com/@esbuild%2faix-ppc64 set size:73829 disposed:false
+61 silly fetch manifest @esbuild/linux-s390x@0.28.2
+62 silly packumentCache full:https://registry.npmmirror.com/@esbuild%2flinux-s390x cache-miss
+63 http fetch GET 200 https://registry.npmmirror.com/@esbuild%2fwin32-ia32 63ms (cache revalidated)
+64 silly packumentCache full:https://registry.npmmirror.com/@esbuild%2fwin32-ia32 set size:213212 disposed:false
+65 silly fetch manifest @esbuild/openbsd-x64@0.28.2
+66 silly packumentCache full:https://registry.npmmirror.com/@esbuild%2fopenbsd-x64 cache-miss
+67 http fetch GET 200 https://registry.npmmirror.com/@esbuild%2fsunos-x64 66ms (cache revalidated)
+68 silly packumentCache full:https://registry.npmmirror.com/@esbuild%2fsunos-x64 set size:212545 disposed:false
+69 silly fetch manifest @esbuild/win32-arm64@0.28.2
+70 silly packumentCache full:https://registry.npmmirror.com/@esbuild%2fwin32-arm64 cache-miss
+71 http fetch GET 200 https://registry.npmmirror.com/@esbuild%2fdarwin-x64 70ms (cache revalidated)
+72 silly packumentCache full:https://registry.npmmirror.com/@esbuild%2fdarwin-x64 set size:213028 disposed:false
+73 silly fetch manifest @esbuild/darwin-arm64@0.28.2
+74 silly packumentCache full:https://registry.npmmirror.com/@esbuild%2fdarwin-arm64 cache-miss
+75 http fetch GET 200 https://registry.npmmirror.com/@esbuild%2fnetbsd-x64 75ms (cache revalidated)
+76 silly packumentCache full:https://registry.npmmirror.com/@esbuild%2fnetbsd-x64 set size:210672 disposed:false
+77 silly fetch manifest @esbuild/netbsd-arm64@0.28.2
+78 silly packumentCache full:https://registry.npmmirror.com/@esbuild%2fnetbsd-arm64 cache-miss
+79 http fetch GET 200 https://registry.npmmirror.com/@esbuild%2fandroid-arm 75ms (cache revalidated)
+80 silly packumentCache full:https://registry.npmmirror.com/@esbuild%2fandroid-arm set size:239348 disposed:false
+81 silly fetch manifest @esbuild/android-arm64@0.28.2
+82 silly packumentCache full:https://registry.npmmirror.com/@esbuild%2fandroid-arm64 cache-miss
+83 http fetch GET 200 https://registry.npmmirror.com/@esbuild%2fandroid-x64 80ms (cache revalidated)
+84 silly packumentCache full:https://registry.npmmirror.com/@esbuild%2fandroid-x64 set size:212375 disposed:false
+85 silly fetch manifest @esbuild/freebsd-arm64@0.28.2
+86 silly packumentCache full:https://registry.npmmirror.com/@esbuild%2ffreebsd-arm64 cache-miss
+87 http fetch GET 200 https://registry.npmmirror.com/@esbuild%2flinux-ia32 82ms (cache revalidated)
+88 silly packumentCache full:https://registry.npmmirror.com/@esbuild%2flinux-ia32 set size:212983 disposed:false
+89 silly fetch manifest @esbuild/linux-loong64@0.28.2
+90 silly packumentCache full:https://registry.npmmirror.com/@esbuild%2flinux-loong64 cache-miss
+91 http fetch GET 200 https://registry.npmmirror.com/@esbuild%2ffreebsd-x64 42ms (cache revalidated)
+92 silly packumentCache full:https://registry.npmmirror.com/@esbuild%2ffreebsd-x64 set size:213923 disposed:false
+93 silly fetch manifest @esbuild/linux-riscv64@0.28.2
+94 silly packumentCache full:https://registry.npmmirror.com/@esbuild%2flinux-riscv64 cache-miss
+95 http fetch GET 200 https://registry.npmmirror.com/@esbuild%2flinux-arm64 44ms (cache revalidated)
+96 silly packumentCache full:https://registry.npmmirror.com/@esbuild%2flinux-arm64 set size:214131 disposed:false
+97 silly fetch manifest @esbuild/openbsd-arm64@0.28.2
+98 silly packumentCache full:https://registry.npmmirror.com/@esbuild%2fopenbsd-arm64 cache-miss
+99 http fetch GET 200 https://registry.npmmirror.com/@esbuild%2fopenbsd-x64 37ms (cache revalidated)
+100 silly packumentCache full:https://registry.npmmirror.com/@esbuild%2fopenbsd-x64 set size:213934 disposed:false
+101 silly fetch manifest @esbuild/linux-mips64el@0.28.2
+102 silly packumentCache full:https://registry.npmmirror.com/@esbuild%2flinux-mips64el cache-miss
+103 http fetch GET 200 https://registry.npmmirror.com/@esbuild%2flinux-s390x 42ms (cache revalidated)
+104 silly packumentCache full:https://registry.npmmirror.com/@esbuild%2flinux-s390x set size:215668 disposed:false
+105 silly fetch manifest @esbuild/openharmony-arm64@0.28.2
+106 silly packumentCache full:https://registry.npmmirror.com/@esbuild%2fopenharmony-arm64 cache-miss
+107 http fetch GET 200 https://registry.npmmirror.com/@esbuild%2flinux-ppc64 45ms (cache revalidated)
+108 silly packumentCache full:https://registry.npmmirror.com/@esbuild%2flinux-ppc64 set size:216203 disposed:false
+109 http fetch GET 200 https://registry.npmmirror.com/@esbuild%2fdarwin-arm64 38ms (cache revalidated)
+110 silly packumentCache full:https://registry.npmmirror.com/@esbuild%2fdarwin-arm64 set size:214829 disposed:false
+111 http fetch GET 200 https://registry.npmmirror.com/@esbuild%2fwin32-arm64 43ms (cache revalidated)
+112 silly packumentCache full:https://registry.npmmirror.com/@esbuild%2fwin32-arm64 set size:214363 disposed:false
+113 http fetch GET 200 https://registry.npmmirror.com/@esbuild%2fandroid-arm64 35ms (cache revalidated)
+114 silly packumentCache full:https://registry.npmmirror.com/@esbuild%2fandroid-arm64 set size:217708 disposed:false
+115 http fetch GET 200 https://registry.npmmirror.com/@esbuild%2flinux-loong64 33ms (cache revalidated)
+116 silly packumentCache full:https://registry.npmmirror.com/@esbuild%2flinux-loong64 set size:270665 disposed:false
+117 http fetch GET 200 https://registry.npmmirror.com/@esbuild%2ffreebsd-arm64 36ms (cache revalidated)
+118 silly packumentCache full:https://registry.npmmirror.com/@esbuild%2ffreebsd-arm64 set size:215741 disposed:false
+119 http fetch GET 200 https://registry.npmmirror.com/@esbuild%2flinux-riscv64 35ms (cache revalidated)
+120 silly packumentCache full:https://registry.npmmirror.com/@esbuild%2flinux-riscv64 set size:215870 disposed:false
+121 http fetch GET 200 https://registry.npmmirror.com/@esbuild%2flinux-mips64el 28ms (cache revalidated)
+122 silly packumentCache full:https://registry.npmmirror.com/@esbuild%2flinux-mips64el set size:217991 disposed:false
+123 http fetch GET 200 https://registry.npmmirror.com/@esbuild%2fopenharmony-arm64 41ms (cache revalidated)
+124 silly packumentCache full:https://registry.npmmirror.com/@esbuild%2fopenharmony-arm64 set size:35732 disposed:false
+125 http fetch GET 200 https://registry.npmmirror.com/@esbuild%2fnetbsd-arm64 72ms (cache revalidated)
+126 silly packumentCache full:https://registry.npmmirror.com/@esbuild%2fnetbsd-arm64 set size:48058 disposed:false
+127 http fetch GET 200 https://registry.npmmirror.com/@esbuild%2fopenbsd-arm64 63ms (cache revalidated)
+128 silly packumentCache full:https://registry.npmmirror.com/@esbuild%2fopenbsd-arm64 set size:53928 disposed:false
+129 silly placeDep ROOT @esbuild/aix-ppc64@0.28.2 OK for: esbuild@0.28.2 want: 0.28.2
+130 silly placeDep ROOT @esbuild/android-arm@0.28.2 OK for: esbuild@0.28.2 want: 0.28.2
+131 silly placeDep ROOT @esbuild/android-arm64@0.28.2 OK for: esbuild@0.28.2 want: 0.28.2
+132 silly placeDep ROOT @esbuild/android-x64@0.28.2 OK for: esbuild@0.28.2 want: 0.28.2
+133 silly placeDep ROOT @esbuild/darwin-arm64@0.28.2 OK for: esbuild@0.28.2 want: 0.28.2
+134 silly placeDep ROOT @esbuild/darwin-x64@0.28.2 OK for: esbuild@0.28.2 want: 0.28.2
+135 silly placeDep ROOT @esbuild/freebsd-arm64@0.28.2 OK for: esbuild@0.28.2 want: 0.28.2
+136 silly placeDep ROOT @esbuild/freebsd-x64@0.28.2 OK for: esbuild@0.28.2 want: 0.28.2
+137 silly placeDep ROOT @esbuild/linux-arm@0.28.2 OK for: esbuild@0.28.2 want: 0.28.2
+138 silly placeDep ROOT @esbuild/linux-arm64@0.28.2 OK for: esbuild@0.28.2 want: 0.28.2
+139 silly placeDep ROOT @esbuild/linux-ia32@0.28.2 OK for: esbuild@0.28.2 want: 0.28.2
+140 silly placeDep ROOT @esbuild/linux-loong64@0.28.2 OK for: esbuild@0.28.2 want: 0.28.2
+141 silly placeDep ROOT @esbuild/linux-mips64el@0.28.2 OK for: esbuild@0.28.2 want: 0.28.2
+142 silly placeDep ROOT @esbuild/linux-ppc64@0.28.2 OK for: esbuild@0.28.2 want: 0.28.2
+143 silly placeDep ROOT @esbuild/linux-riscv64@0.28.2 OK for: esbuild@0.28.2 want: 0.28.2
+144 silly placeDep ROOT @esbuild/linux-s390x@0.28.2 OK for: esbuild@0.28.2 want: 0.28.2
+145 silly placeDep ROOT @esbuild/linux-x64@0.28.2 OK for: esbuild@0.28.2 want: 0.28.2
+146 silly placeDep ROOT @esbuild/netbsd-arm64@0.28.2 OK for: esbuild@0.28.2 want: 0.28.2
+147 silly placeDep ROOT @esbuild/netbsd-x64@0.28.2 OK for: esbuild@0.28.2 want: 0.28.2
+148 silly placeDep ROOT @esbuild/openbsd-arm64@0.28.2 OK for: esbuild@0.28.2 want: 0.28.2
+149 silly placeDep ROOT @esbuild/openbsd-x64@0.28.2 OK for: esbuild@0.28.2 want: 0.28.2
+150 silly placeDep ROOT @esbuild/openharmony-arm64@0.28.2 OK for: esbuild@0.28.2 want: 0.28.2
+151 silly placeDep ROOT @esbuild/sunos-x64@0.28.2 OK for: esbuild@0.28.2 want: 0.28.2
+152 silly placeDep ROOT @esbuild/win32-arm64@0.28.2 OK for: esbuild@0.28.2 want: 0.28.2
+153 silly placeDep ROOT @esbuild/win32-ia32@0.28.2 OK for: esbuild@0.28.2 want: 0.28.2
+154 silly placeDep ROOT @esbuild/win32-x64@0.28.2 OK for: esbuild@0.28.2 want: 0.28.2
+155 silly reify moves {}
+156 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\47503\workspace\snow-sim\node_modules\@esbuild\win32-ia32
+157 silly reify mark deleted [
+157 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\47503\\workspace\\snow-sim\\node_modules\\@esbuild\\win32-ia32'
+157 silly reify ]
+158 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\47503\workspace\snow-sim\node_modules\@esbuild\win32-arm64
+159 silly reify mark deleted [
+159 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\47503\\workspace\\snow-sim\\node_modules\\@esbuild\\win32-arm64'
+159 silly reify ]
+160 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\47503\workspace\snow-sim\node_modules\@esbuild\sunos-x64
+161 silly reify mark deleted [
+161 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\47503\\workspace\\snow-sim\\node_modules\\@esbuild\\sunos-x64'
+161 silly reify ]
+162 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\47503\workspace\snow-sim\node_modules\@esbuild\openharmony-arm64
+163 silly reify mark deleted [
+163 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\47503\\workspace\\snow-sim\\node_modules\\@esbuild\\openharmony-arm64'
+163 silly reify ]
+164 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\47503\workspace\snow-sim\node_modules\@esbuild\openbsd-x64
+165 silly reify mark deleted [
+165 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\47503\\workspace\\snow-sim\\node_modules\\@esbuild\\openbsd-x64'
+165 silly reify ]
+166 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\47503\workspace\snow-sim\node_modules\@esbuild\openbsd-arm64
+167 silly reify mark deleted [
+167 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\47503\\workspace\\snow-sim\\node_modules\\@esbuild\\openbsd-arm64'
+167 silly reify ]
+168 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\47503\workspace\snow-sim\node_modules\@esbuild\netbsd-x64
+169 silly reify mark deleted [
+169 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\47503\\workspace\\snow-sim\\node_modules\\@esbuild\\netbsd-x64'
+169 silly reify ]
+170 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\47503\workspace\snow-sim\node_modules\@esbuild\netbsd-arm64
+171 silly reify mark deleted [
+171 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\47503\\workspace\\snow-sim\\node_modules\\@esbuild\\netbsd-arm64'
+171 silly reify ]
+172 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\47503\workspace\snow-sim\node_modules\@esbuild\linux-x64
+173 silly reify mark deleted [
+173 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\47503\\workspace\\snow-sim\\node_modules\\@esbuild\\linux-x64'
+173 silly reify ]
+174 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\47503\workspace\snow-sim\node_modules\@esbuild\linux-s390x
+175 silly reify mark deleted [
+175 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\47503\\workspace\\snow-sim\\node_modules\\@esbuild\\linux-s390x'
+175 silly reify ]
+176 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\47503\workspace\snow-sim\node_modules\@esbuild\linux-riscv64
+177 silly reify mark deleted [
+177 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\47503\\workspace\\snow-sim\\node_modules\\@esbuild\\linux-riscv64'
+177 silly reify ]
+178 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\47503\workspace\snow-sim\node_modules\@esbuild\linux-ppc64
+179 silly reify mark deleted [
+179 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\47503\\workspace\\snow-sim\\node_modules\\@esbuild\\linux-ppc64'
+179 silly reify ]
+180 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\47503\workspace\snow-sim\node_modules\@esbuild\linux-mips64el
+181 silly reify mark deleted [
+181 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\47503\\workspace\\snow-sim\\node_modules\\@esbuild\\linux-mips64el'
+181 silly reify ]
+182 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\47503\workspace\snow-sim\node_modules\@esbuild\linux-loong64
+183 silly reify mark deleted [
+183 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\47503\\workspace\\snow-sim\\node_modules\\@esbuild\\linux-loong64'
+183 silly reify ]
+184 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\47503\workspace\snow-sim\node_modules\@esbuild\linux-ia32
+185 silly reify mark deleted [
+185 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\47503\\workspace\\snow-sim\\node_modules\\@esbuild\\linux-ia32'
+185 silly reify ]
+186 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\47503\workspace\snow-sim\node_modules\@esbuild\linux-arm64
+187 silly reify mark deleted [
+187 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\47503\\workspace\\snow-sim\\node_modules\\@esbuild\\linux-arm64'
+187 silly reify ]
+188 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\47503\workspace\snow-sim\node_modules\@esbuild\linux-arm
+189 silly reify mark deleted [
+189 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\47503\\workspace\\snow-sim\\node_modules\\@esbuild\\linux-arm'
+189 silly reify ]
+190 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\47503\workspace\snow-sim\node_modules\@esbuild\freebsd-x64
+191 silly reify mark deleted [
+191 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\47503\\workspace\\snow-sim\\node_modules\\@esbuild\\freebsd-x64'
+191 silly reify ]
+192 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\47503\workspace\snow-sim\node_modules\@esbuild\freebsd-arm64
+193 silly reify mark deleted [
+193 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\47503\\workspace\\snow-sim\\node_modules\\@esbuild\\freebsd-arm64'
+193 silly reify ]
+194 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\47503\workspace\snow-sim\node_modules\@esbuild\darwin-x64
+195 silly reify mark deleted [
+195 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\47503\\workspace\\snow-sim\\node_modules\\@esbuild\\darwin-x64'
+195 silly reify ]
+196 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\47503\workspace\snow-sim\node_modules\@esbuild\darwin-arm64
+197 silly reify mark deleted [
+197 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\47503\\workspace\\snow-sim\\node_modules\\@esbuild\\darwin-arm64'
+197 silly reify ]
+198 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\47503\workspace\snow-sim\node_modules\@esbuild\android-x64
+199 silly reify mark deleted [
+199 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\47503\\workspace\\snow-sim\\node_modules\\@esbuild\\android-x64'
+199 silly reify ]
+200 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\47503\workspace\snow-sim\node_modules\@esbuild\android-arm64
+201 silly reify mark deleted [
+201 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\47503\\workspace\\snow-sim\\node_modules\\@esbuild\\android-arm64'
+201 silly reify ]
+202 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\47503\workspace\snow-sim\node_modules\@esbuild\android-arm
+203 silly reify mark deleted [
+203 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\47503\\workspace\\snow-sim\\node_modules\\@esbuild\\android-arm'
+203 silly reify ]
+204 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\47503\workspace\snow-sim\node_modules\@esbuild\aix-ppc64
+205 silly reify mark deleted [
+205 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\47503\\workspace\\snow-sim\\node_modules\\@esbuild\\aix-ppc64'
+205 silly reify ]
+206 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\47503\workspace\snow-sim\node_modules\lightningcss-win32-arm64-msvc
+207 silly reify mark deleted [
+207 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\47503\\workspace\\snow-sim\\node_modules\\lightningcss-win32-arm64-msvc'
+207 silly reify ]
+208 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\47503\workspace\snow-sim\node_modules\lightningcss-linux-x64-musl
+209 silly reify mark deleted [
+209 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\47503\\workspace\\snow-sim\\node_modules\\lightningcss-linux-x64-musl'
+209 silly reify ]
+210 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\47503\workspace\snow-sim\node_modules\lightningcss-linux-x64-gnu
+211 silly reify mark deleted [
+211 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\47503\\workspace\\snow-sim\\node_modules\\lightningcss-linux-x64-gnu'
+211 silly reify ]
+212 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\47503\workspace\snow-sim\node_modules\lightningcss-linux-arm64-musl
+213 silly reify mark deleted [
+213 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\47503\\workspace\\snow-sim\\node_modules\\lightningcss-linux-arm64-musl'
+213 silly reify ]
+214 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\47503\workspace\snow-sim\node_modules\lightningcss-linux-arm64-gnu
+215 silly reify mark deleted [
+215 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\47503\\workspace\\snow-sim\\node_modules\\lightningcss-linux-arm64-gnu'
+215 silly reify ]
+216 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\47503\workspace\snow-sim\node_modules\lightningcss-linux-arm-gnueabihf
+217 silly reify mark deleted [
+217 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\47503\\workspace\\snow-sim\\node_modules\\lightningcss-linux-arm-gnueabihf'
+217 silly reify ]
+218 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\47503\workspace\snow-sim\node_modules\lightningcss-freebsd-x64
+219 silly reify mark deleted [
+219 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\47503\\workspace\\snow-sim\\node_modules\\lightningcss-freebsd-x64'
+219 silly reify ]
+220 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\47503\workspace\snow-sim\node_modules\lightningcss-darwin-x64
+221 silly reify mark deleted [
+221 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\47503\\workspace\\snow-sim\\node_modules\\lightningcss-darwin-x64'
+221 silly reify ]
+222 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\47503\workspace\snow-sim\node_modules\lightningcss-darwin-arm64
+223 silly reify mark deleted [
+223 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\47503\\workspace\\snow-sim\\node_modules\\lightningcss-darwin-arm64'
+223 silly reify ]
+224 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\47503\workspace\snow-sim\node_modules\lightningcss-android-arm64
+225 silly reify mark deleted [
+225 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\47503\\workspace\\snow-sim\\node_modules\\lightningcss-android-arm64'
+225 silly reify ]
+226 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\47503\workspace\snow-sim\node_modules\fsevents
+227 silly reify mark deleted [
+227 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\47503\\workspace\\snow-sim\\node_modules\\fsevents'
+227 silly reify ]
+228 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\47503\workspace\snow-sim\node_modules\@typescript\typescript-win32-arm64
+229 silly reify mark deleted [
+229 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\47503\\workspace\\snow-sim\\node_modules\\@typescript\\typescript-win32-arm64'
+229 silly reify ]
+230 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\47503\workspace\snow-sim\node_modules\@typescript\typescript-sunos-x64
+231 silly reify mark deleted [
+231 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\47503\\workspace\\snow-sim\\node_modules\\@typescript\\typescript-sunos-x64'
+231 silly reify ]
+232 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\47503\workspace\snow-sim\node_modules\@typescript\typescript-openbsd-x64
+233 silly reify mark deleted [
+233 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\47503\\workspace\\snow-sim\\node_modules\\@typescript\\typescript-openbsd-x64'
+233 silly reify ]
+234 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\47503\workspace\snow-sim\node_modules\@typescript\typescript-openbsd-arm64
+235 silly reify mark deleted [
+235 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\47503\\workspace\\snow-sim\\node_modules\\@typescript\\typescript-openbsd-arm64'
+235 silly reify ]
+236 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\47503\workspace\snow-sim\node_modules\@typescript\typescript-netbsd-x64
+237 silly reify mark deleted [
+237 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\47503\\workspace\\snow-sim\\node_modules\\@typescript\\typescript-netbsd-x64'
+237 silly reify ]
+238 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\47503\workspace\snow-sim\node_modules\@typescript\typescript-netbsd-arm64
+239 silly reify mark deleted [
+239 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\47503\\workspace\\snow-sim\\node_modules\\@typescript\\typescript-netbsd-arm64'
+239 silly reify ]
+240 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\47503\workspace\snow-sim\node_modules\@typescript\typescript-linux-x64
+241 silly reify mark deleted [
+241 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\47503\\workspace\\snow-sim\\node_modules\\@typescript\\typescript-linux-x64'
+241 silly reify ]
+242 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\47503\workspace\snow-sim\node_modules\@typescript\typescript-linux-s390x
+243 silly reify mark deleted [
+243 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\47503\\workspace\\snow-sim\\node_modules\\@typescript\\typescript-linux-s390x'
+243 silly reify ]
+244 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\47503\workspace\snow-sim\node_modules\@typescript\typescript-linux-riscv64
+245 silly reify mark deleted [
+245 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\47503\\workspace\\snow-sim\\node_modules\\@typescript\\typescript-linux-riscv64'
+245 silly reify ]
+246 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\47503\workspace\snow-sim\node_modules\@typescript\typescript-linux-ppc64
+247 silly reify mark deleted [
+247 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\47503\\workspace\\snow-sim\\node_modules\\@typescript\\typescript-linux-ppc64'
+247 silly reify ]
+248 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\47503\workspace\snow-sim\node_modules\@typescript\typescript-linux-mips64el
+249 silly reify mark deleted [
+249 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\47503\\workspace\\snow-sim\\node_modules\\@typescript\\typescript-linux-mips64el'
+249 silly reify ]
+250 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\47503\workspace\snow-sim\node_modules\@typescript\typescript-linux-loong64
+251 silly reify mark deleted [
+251 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\47503\\workspace\\snow-sim\\node_modules\\@typescript\\typescript-linux-loong64'
+251 silly reify ]
+252 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\47503\workspace\snow-sim\node_modules\@typescript\typescript-linux-arm64
+253 silly reify mark deleted [
+253 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\47503\\workspace\\snow-sim\\node_modules\\@typescript\\typescript-linux-arm64'
+253 silly reify ]
+254 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\47503\workspace\snow-sim\node_modules\@typescript\typescript-linux-arm
+255 silly reify mark deleted [
+255 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\47503\\workspace\\snow-sim\\node_modules\\@typescript\\typescript-linux-arm'
+255 silly reify ]
+256 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\47503\workspace\snow-sim\node_modules\@typescript\typescript-freebsd-x64
+257 silly reify mark deleted [
+257 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\47503\\workspace\\snow-sim\\node_modules\\@typescript\\typescript-freebsd-x64'
+257 silly reify ]
+258 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\47503\workspace\snow-sim\node_modules\@typescript\typescript-freebsd-arm64
+259 silly reify mark deleted [
+259 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\47503\\workspace\\snow-sim\\node_modules\\@typescript\\typescript-freebsd-arm64'
+259 silly reify ]
+260 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\47503\workspace\snow-sim\node_modules\@typescript\typescript-darwin-x64
+261 silly reify mark deleted [
+261 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\47503\\workspace\\snow-sim\\node_modules\\@typescript\\typescript-darwin-x64'
+261 silly reify ]
+262 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\47503\workspace\snow-sim\node_modules\@typescript\typescript-darwin-arm64
+263 silly reify mark deleted [
+263 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\47503\\workspace\\snow-sim\\node_modules\\@typescript\\typescript-darwin-arm64'
+263 silly reify ]
+264 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\47503\workspace\snow-sim\node_modules\@typescript\typescript-aix-ppc64
+265 silly reify mark deleted [
+265 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\47503\\workspace\\snow-sim\\node_modules\\@typescript\\typescript-aix-ppc64'
+265 silly reify ]
+266 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\47503\workspace\snow-sim\node_modules\@rolldown\binding-win32-arm64-msvc
+267 silly reify mark deleted [
+267 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\47503\\workspace\\snow-sim\\node_modules\\@rolldown\\binding-win32-arm64-msvc'
+267 silly reify ]
+268 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\47503\workspace\snow-sim\node_modules\@rolldown\binding-wasm32-wasi
+269 silly reify mark deleted [
+269 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\47503\\workspace\\snow-sim\\node_modules\\@rolldown\\binding-wasm32-wasi'
+269 silly reify ]
+270 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\47503\workspace\snow-sim\node_modules\@rolldown\binding-openharmony-arm64
+271 silly reify mark deleted [
+271 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\47503\\workspace\\snow-sim\\node_modules\\@rolldown\\binding-openharmony-arm64'
+271 silly reify ]
+272 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\47503\workspace\snow-sim\node_modules\@rolldown\binding-linux-x64-musl
+273 silly reify mark deleted [
+273 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\47503\\workspace\\snow-sim\\node_modules\\@rolldown\\binding-linux-x64-musl'
+273 silly reify ]
+274 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\47503\workspace\snow-sim\node_modules\@rolldown\binding-linux-x64-gnu
+275 silly reify mark deleted [
+275 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\47503\\workspace\\snow-sim\\node_modules\\@rolldown\\binding-linux-x64-gnu'
+275 silly reify ]
+276 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\47503\workspace\snow-sim\node_modules\@rolldown\binding-linux-s390x-gnu
+277 silly reify mark deleted [
+277 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\47503\\workspace\\snow-sim\\node_modules\\@rolldown\\binding-linux-s390x-gnu'
+277 silly reify ]
+278 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\47503\workspace\snow-sim\node_modules\@rolldown\binding-linux-ppc64-gnu
+279 silly reify mark deleted [
+279 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\47503\\workspace\\snow-sim\\node_modules\\@rolldown\\binding-linux-ppc64-gnu'
+279 silly reify ]
+280 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\47503\workspace\snow-sim\node_modules\@rolldown\binding-linux-arm64-musl
+281 silly reify mark deleted [
+281 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\47503\\workspace\\snow-sim\\node_modules\\@rolldown\\binding-linux-arm64-musl'
+281 silly reify ]
+282 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\47503\workspace\snow-sim\node_modules\@rolldown\binding-linux-arm64-gnu
+283 silly reify mark deleted [
+283 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\47503\\workspace\\snow-sim\\node_modules\\@rolldown\\binding-linux-arm64-gnu'
+283 silly reify ]
+284 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\47503\workspace\snow-sim\node_modules\@rolldown\binding-linux-arm-gnueabihf
+285 silly reify mark deleted [
+285 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\47503\\workspace\\snow-sim\\node_modules\\@rolldown\\binding-linux-arm-gnueabihf'
+285 silly reify ]
+286 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\47503\workspace\snow-sim\node_modules\@rolldown\binding-freebsd-x64
+287 silly reify mark deleted [
+287 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\47503\\workspace\\snow-sim\\node_modules\\@rolldown\\binding-freebsd-x64'
+287 silly reify ]
+288 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\47503\workspace\snow-sim\node_modules\@rolldown\binding-darwin-x64
+289 silly reify mark deleted [
+289 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\47503\\workspace\\snow-sim\\node_modules\\@rolldown\\binding-darwin-x64'
+289 silly reify ]
+290 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\47503\workspace\snow-sim\node_modules\@rolldown\binding-darwin-arm64
+291 silly reify mark deleted [
+291 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\47503\\workspace\\snow-sim\\node_modules\\@rolldown\\binding-darwin-arm64'
+291 silly reify ]
+292 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\47503\workspace\snow-sim\node_modules\@rolldown\binding-android-arm64
+293 silly reify mark deleted [
+293 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\47503\\workspace\\snow-sim\\node_modules\\@rolldown\\binding-android-arm64'
+293 silly reify ]
+294 verbose reify failed optional dependency D:\work\biaozhu\userFeedBack\task-data\47503\workspace\snow-sim\node_modules\@rolldown\binding-android-arm-eabi
+295 silly reify mark deleted [
+295 silly reify   'D:\\work\\biaozhu\\userFeedBack\\task-data\\47503\\workspace\\snow-sim\\node_modules\\@rolldown\\binding-android-arm-eabi'
+295 silly reify ]
+296 http cache @esbuild/win32-x64@https://registry.npmmirror.com/@esbuild/win32-x64/-/win32-x64-0.28.2.tgz 1ms (cache hit)
+297 http cache tsx@https://registry.npmmirror.com/tsx/-/tsx-4.23.15.tgz 0ms (cache hit)
+298 http cache esbuild@https://registry.npmmirror.com/esbuild/-/esbuild-0.28.2.tgz 0ms (cache hit)
+299 info run esbuild@0.28.2 postinstall node_modules/esbuild node install.js
+300 info run esbuild@0.28.2 postinstall { code: 0, signal: null }
+301 silly ADD node_modules/@esbuild/win32-x64
+302 silly ADD
+303 silly ADD
+304 silly ADD
+305 silly ADD
+306 silly ADD
+307 silly ADD
+308 silly ADD
+309 silly ADD
+310 silly ADD
+311 silly ADD
+312 silly ADD
+313 silly ADD
+314 silly ADD
+315 silly ADD
+316 silly ADD
+317 silly ADD
+318 silly ADD
+319 silly ADD
+320 silly ADD
+321 silly ADD
+322 silly ADD
+323 silly ADD
+324 silly ADD
+325 silly ADD
+326 silly ADD
+327 silly ADD node_modules/esbuild
+328 silly ADD node_modules/tsx
+329 silly ADD
+330 silly ADD
+331 silly ADD
+332 silly ADD
+333 silly ADD
+334 silly ADD
+335 silly ADD
+336 silly ADD
+337 silly ADD
+338 silly ADD
+339 silly ADD
+340 silly ADD
+341 silly ADD
+342 silly ADD
+343 silly ADD
+344 silly ADD
+345 silly ADD
+346 silly ADD
+347 silly ADD
+348 silly ADD
+349 silly ADD
+350 silly ADD
+351 silly ADD
+352 silly ADD
+353 silly ADD
+354 silly ADD
+355 silly ADD
+356 silly ADD
+357 silly ADD
+358 silly ADD
+359 silly ADD
+360 silly ADD
+361 silly ADD
+362 silly ADD
+363 silly ADD
+364 silly ADD
+365 silly ADD
+366 silly ADD
+367 silly ADD
+368 silly ADD
+369 silly ADD
+370 silly ADD
+371 silly ADD
+372 silly ADD
+373 silly ADD
+374 verbose cwd D:\work\biaozhu\userFeedBack\task-data\47503\workspace\snow-sim
+375 verbose os Windows_NT 10.0.26200
+376 verbose node v22.21.0
+377 verbose npm  v10.9.4
+378 verbose exit 0
+379 info ok
